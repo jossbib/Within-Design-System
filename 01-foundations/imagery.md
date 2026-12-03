@@ -2,7 +2,7 @@
 
 Brand graphics and photography.
 
-> **Status: started.** Categories are taken from the [brand book](https://docs.google.com/presentation/d/10adt0hE1NL03DJu31Li8YJrdnTZbtgfCTYKqPR8RuIU/edit). Descriptions and rules are placeholders.
+> **Status: complete (first version).** Categories are taken from the [brand book](https://docs.google.com/presentation/d/10adt0hE1NL03DJu31Li8YJrdnTZbtgfCTYKqPR8RuIU/edit). All sections are written. Slide sizes and placement are in [layout-rules.md](../02-presentations/layout-rules.md#images-on-slides).
 
 ## Brand graphics: brushes
 
@@ -99,4 +99,24 @@ Files: the full set, already in the brand style, is in [assets/icons/lucide/](..
 
 ## Things to avoid
 
-_To be added._
+**Photos**
+
+- Stock photos of people, or any image of people made with AI. Cover images made with AI.
+- Posed or staged shots: handshakes, pointing at laptops, people smiling at the camera during a session.
+- Dark, moody or low-light photos of people.
+- Sepia, tints, filters and vignettes. The only colour treatment is the Magenta duotone, and only on metaphor images.
+- Drop shadows, borders, rounded corners or other effects on photos. Stretching or squashing a photo.
+- Busy images behind text, logos or the brush stroke.
+- Photos too small for the space. Full-bleed images need to be at least 1920 px wide.
+
+**Brush strokes**
+
+- Strokes that aren't in the assets folder, including ones drawn by hand or made with AI or CSS.
+- Recolouring, stretching or adding effects to a stroke.
+- More than one stroke per page, or a stroke running off two edges (except the corner label).
+- Body text or italics on a stroke.
+
+**Other graphics**
+
+- Icons from any set other than Lucide.
+- Illustrations, clip art or 3D renders used in place of photos.
