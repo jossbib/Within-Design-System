@@ -53,6 +53,30 @@ Real people at real WITHIN sessions: leaders talking, listening and building on 
 
 **For AI tools:** choose from the supplied photos. Never generate photos of people, and never use stock photos of people.
 
+## Photography: cover images
+
+A cover image sets the tone before anyone reads a word. It's used full bleed on deck covers and closing slides, and can be used on report covers and website headers in future.
+
+| Type | When to use | Treatment |
+|---|---|---|
+| Session photo | **Default.** Covers that introduce WITHIN, or when there's no image picked for the client. | Black and white, following [Photography: people](#photography-people). |
+| Metaphor image | A deck for a particular client, where one image can stand for their brief: new growth for a reboot, an orchestra for alignment, a murmuration for many people moving as one. | Full colour, or Magenta duotone. |
+| Closing image | The last slide or page. A general place: somewhere calm and open that suggests getting together, not a specific venue. | Black and white. |
+
+**Choosing a metaphor image:**
+
+- **One clear idea,** so the reader gets it in a second. It should link to the brief, not just look nice.
+- **Real photography** of nature, places or people in action. No illustrations, 3D renders or text in the image.
+- **No recognisable faces or brands.**
+- **Calm space for the title,** usually the left half, so the title, brush stroke and logo sit on an even area. White title on dark photos, Magenta on light ones.
+- **Licensed stock photos are fine.** Don't generate cover images with AI tools.
+
+**Magenta duotone:** for metaphor images only. The photo is mapped from Black in the shadows to Magenta in the highlights, with no other colours. Titles and the logo on it are White.
+
+**Slides:** see [layout-rules.md → Cover and closing photos](../02-presentations/layout-rules.md#cover-and-closing-photos).
+
+**Files:** [assets/photography/slide-backgrounds/](../assets/photography/slide-backgrounds/), 1920 × 1080 px (16:9): `cover-dark.jpg` and `cover-light.jpg` (metaphor images in colour), `cover-magenta.jpg` (Magenta duotone) and `closing.jpg`. Full-size masters are on Google Drive.
+
 ## Photography: product
 
 | Style | When to use |

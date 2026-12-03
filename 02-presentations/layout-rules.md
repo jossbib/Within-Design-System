@@ -228,8 +228,9 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 ### Cover and closing photos
 
 - Full bleed (see [Slide size and margins](#slide-size-and-margins)).
-- **Black and white** by default.
-- **Full colour** when the photo has been chosen for that client's deck, such as an image that speaks to their brief.
+- **Black and white** by default: a session photo on the cover, a general place on the closing slide.
+- **Full colour** or **Magenta duotone** when a metaphor image has been chosen for that client's deck, one that speaks to their brief.
+- How to choose them, and the duotone treatment: [imagery.md → Photography: cover images](../01-foundations/imagery.md#photography-cover-images).
 
 ### Workshop and event photos
 
