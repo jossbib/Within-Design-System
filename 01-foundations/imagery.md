@@ -31,12 +31,27 @@ The same files are in the `graphics` folder of the [brand assets folder on Googl
 
 ## Photography: people
 
+Real people at real WITHIN sessions: leaders talking, listening and building on each other's ideas. The photos should feel like you're in the room.
+
+**What makes a WITHIN people photo:**
+
+- **Real moments, not poses.** People mid-conversation, laughing, writing on a wall of sticky notes, presenting to a circle of chairs. Nobody looks at the camera, except in team photos and headshots.
+- **The group and the room.** Wide shots show the space and how people are arranged, such as a circle or a team at a wall. Close shots show one or two faces and a real reaction.
+- **Bright and natural.** Daylight or even indoor light, clean backgrounds, nothing dark or moody. Leave enough room around people to crop.
+- **Our people and our clients.** Only photos from WITHIN sessions or of the WITHIN team.
+
 | Style | When to use |
 |---|---|
-| Black and white | Primary. Use this by default. |
-| Colour | _To be added_ |
+| Black and white | **Primary. Use this by default:** team and founder photos, headshots, cover and closing slides, and any photo that stands for WITHIN in general, such as on the website, in proposals or on an about page. |
+| Colour | Photos of a particular session, such as a case study or an event recap. The colour of the sticky notes and the room carries the energy of the day. |
 
-_To be added: a description of the style (subject, framing, mood) that a person or an AI tool could follow when choosing or creating images._
+**Black and white** means a true neutral greyscale with clean whites and solid blacks. No sepia, tint or Magenta wash.
+
+**Slides:** sizes, crops and captions are in [layout-rules.md → Images on slides](../02-presentations/layout-rules.md#images-on-slides).
+
+**Files:** [assets/photography/people/](../assets/photography/people/). Full-size masters are in the `photography/people` folder of the [brand assets folder on Google Drive](https://drive.google.com/drive/folders/18U7Elyr0tq11N-YQ8gu9d1bOpRqSHczg).
+
+**For AI tools:** choose from the supplied photos. Never generate photos of people, and never use stock photos of people.
 
 ## Photography: product
 
