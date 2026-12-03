@@ -79,12 +79,17 @@ A cover image sets the tone before anyone reads a word. It's used full bleed on 
 
 ## Photography: product
 
-| Style | When to use |
-|---|---|
-| Rendered | Primary. Use this by default. |
-| Out in the wild | _To be added_ |
+WITHIN's products are the physical materials made for sessions, such as workshop cards, toolkits and printed handouts.
 
-_To be added: a description of the style._
+| Style | When to use | What it looks like |
+|---|---|---|
+| Rendered | **Primary. Use this by default:** in proposals, on the website and on toolkit pages. Anywhere that shows what a product is. | A clean mockup on a plain Mid grey (`#DFDCD1`) background, lit from above with a soft shadow. A few items fanned out at slight angles so the front and back designs both show. Real designs only, no placeholder text. |
+| Out in the wild | In case studies and event recaps, as proof that the product was used. | A real photo of the materials in use at a session or on site: in hands, on tables, on lanyards. Full colour, following [Photography: people](#photography-people). |
+
+- **Show the real thing.** Never mock up a product that doesn't exist yet as if it were finished.
+- **Client-branded materials,** such as a programme made for one client, are only shown where that client's logo is allowed.
+
+**Files:** on Google Drive only, in the `photography/product` folder of the [brand assets folder](https://drive.google.com/drive/folders/18U7Elyr0tq11N-YQ8gu9d1bOpRqSHczg) (access needed). They're not kept in this public repo because some show client branding.
 
 ## Icons
 

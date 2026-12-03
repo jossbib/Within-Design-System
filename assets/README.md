@@ -62,5 +62,6 @@ This repo is public, so these stay on Google Drive only:
 
 - **Full-size masters.** Slide backgrounds at about 3800 px wide, people photos at 2500 px, and the logos at 9311 × 4500 px.
 - **Client logos.** These belong to other companies and are for internal use only.
+- **Product photos.** Some show client-branded materials. They're in `photography/product` on Google Drive.
 
 Keep each file here under 1 MB. For anything larger, put it on Google Drive and link to it.
