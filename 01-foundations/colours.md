@@ -11,7 +11,7 @@ The brand colours and how to use them.
 | Magenta | `#FF1493` | The accent colour: highlights, the brush stroke, cover backgrounds and main buttons. Use it sparingly. |
 | Dark grey | `#2D2D2C` | Secondary text, dark buttons and dark backgrounds, such as the website header. |
 | Mid grey | `#DFDCD1` | Thin dividers, chart gridlines and chart background bands. |
-| Off white | `#F0F1EC` | The main background for slides and pages. |
+| Off white | `#F0F1EC` | The main background for slides and pages, and the second brush stroke colour. |
 
 ## Secondary colours
 
@@ -99,7 +99,7 @@ These pairings pass on contrast, but we don't use them:
 - Don't use tints, shades or any colour outside the palette, including other greys.
 - Don't use White as a slide background. It's for cards.
 - Don't use Magenta as decoration, or for more than about a fifth of the text on a slide.
-- Don't recolour the brush stroke. It's always Magenta.
+- Don't recolour the brush stroke. Use the Magenta or Off white stroke file as supplied.
 - Don't use Yellow for text or backgrounds. It's for diagrams and illustrations only.
 - Don't put a Yellow shape on its own on Off white or White. It almost disappears (about 1:1 contrast). Put Black text on it or a Black element next to it.
 - Don't rely on colour alone to show meaning. A group marked in Green or Blue should also have a label or key, so it still makes sense when printed in black and white or read by someone who is colour-blind.

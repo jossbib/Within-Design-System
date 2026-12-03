@@ -12,7 +12,7 @@ The files here are web-ready copies. The full-size masters are kept in the [bran
 |---|---|---|
 | [logos/](logos/) | `within-logo-colour.svg`, `-colour-inverted.svg`, `-black.svg`, `-magenta.svg`, `-white.svg` | Use the SVG wherever you can. It works at any size. |
 | [logos/png/](logos/png/) | The same five logos as PNG, 2235 × 1080 px, transparent background | For tools that can't use SVG, such as Google Slides. |
-| [graphics/](graphics/) | `brush-stroke-magenta-01.png`, `brush-stroke-magenta-02.png` | The two Magenta brush strokes, transparent background. See the [brush stroke rules](../02-presentations/layout-rules.md). |
+| [graphics/](graphics/) | `brush-stroke-magenta-01.png`, `-02.png`, `brush-stroke-off-white-01.png`, `-02.png` | The brush strokes in Magenta and Off white, transparent background. See the [brush stroke rules](../01-foundations/imagery.md#brand-graphics-brushes). |
 | [photography/slide-backgrounds/](photography/slide-backgrounds/) | `cover-dark.jpg`, `cover-light.jpg`, `cover-magenta.jpg`, `closing.jpg` | Full-bleed photos for cover and closing slides, 1920 × 1080 px (16:9). |
 | [photography/people/](photography/people/) | `within-founders.jpg`, `within-workshop-square.jpg`, `within-workshop-wide.jpg` | Photos of the founders and workshops, 1920 px on the long side. Also published on the WITHIN website. |
 | [icons/lucide/](icons/lucide/) | All 2,401 [Lucide](https://lucide.dev) icons as SVG, one file per icon | Already set to the brand style: Black (`#1B1212`), stroke width 1.5. See [Icons](#icons) below. |

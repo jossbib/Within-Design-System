@@ -12,7 +12,7 @@ The rules that keep every slide consistent, whoever (or whatever) builds it.
 
 **Bottom edge:** content stops at 376 pt from the top. The strip below is kept for the footer.
 
-**Exceptions:** cover photos, closing-slide photos and the magenta brush stroke can run off the edge of the slide (full bleed).
+**Exceptions:** cover photos, closing-slide photos and the brush stroke can run off the edge of the slide (full bleed).
 
 ## Column grid
 
@@ -196,7 +196,7 @@ Typical uses:
 - **Photo credits**: the "Designed and facilitated by WITHIN" line and the date (see [Images on slides](#images-on-slides)).
 - **Key sessions and joint activity** in charts.
 - **Cover titles** on light photos.
-- **The brush stroke.**
+- **The Magenta brush stroke.**
 
 If more than about a fifth of the text on a slide is Magenta, it has stopped highlighting anything.
 
@@ -258,14 +258,14 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 
 ## Brush stroke
 
-The Magenta brush stroke is WITHIN's signature graphic. Use it where it does a job, never as decoration.
+The brush stroke is WITHIN's signature graphic. Use it where it does a job, never as decoration. The general rules are in [imagery.md → Brand graphics: brushes](../01-foundations/imagery.md#brand-graphics-brushes).
 
-- **Colour:** always Magenta. Never recolour it.
-- **Shape:** use one of the two supplied stroke files, [brush-stroke-magenta-01.png](../assets/graphics/brush-stroke-magenta-01.png) or [brush-stroke-magenta-02.png](../assets/graphics/brush-stroke-magenta-02.png). You can flip or mirror a stroke for variety, but never squash or stretch it out of proportion.
+- **Colour:** Magenta by default. Use the Off white stroke on a Magenta, Black, Dark grey or dark photo background. Never recolour a stroke yourself.
+- **Shape:** use one of the supplied stroke files in [assets/graphics/](../assets/graphics/). You can flip or mirror a stroke for variety, but never squash or stretch it out of proportion.
 - **Bleed:** the stroke may run off **one edge** of the slide, never two. The corner label (use 4) is the one exception: it crosses a corner.
 - **One per slide.** Two strokes can overlap only when they read as a single shape, as on a logo wall.
 
-**There are four uses:**
+**There are four uses.** They're described with the Magenta stroke. On the Off white stroke, swap the White text and logos for the colours under "On the stroke" below.
 
 1. **Cover title band.** Runs off the left edge and ends between about halfway and four-fifths of the way across, around the vertical middle of the slide. Everything on it starts on the 30 pt margin, in White:
    - title in Proxima Nova Bold: 60 pt, or 44 pt for a two-line title
@@ -275,7 +275,10 @@ The Magenta brush stroke is WITHIN's signature graphic. Use it where it does a j
 3. **Behind a logo wall.** Turned to run vertically behind client logos in columns 7–12, with the logos in White. It bleeds off the top or the bottom, not both.
 4. **Corner label** on a cover. A short stroke set diagonally across the top-right corner, carrying a one- or two-word status such as "Adapted scope". Text in Proxima Nova Bold 12 pt, White, capitals, following the angle of the stroke.
 
-**On the stroke:** only White Proxima Nova Bold text and White logos, plus the cover date. No body text, no italics.
+**On the stroke:** Proxima Nova Bold text and logos only, plus the cover date. No body text, no italics.
+
+- **Magenta stroke:** White text, White logos.
+- **Off white stroke:** Black or Magenta text; Full colour, Black or Magenta logos.
 
 ## Charts and data
 

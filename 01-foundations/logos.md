@@ -10,7 +10,7 @@ Which logo to use, and how to use it.
 |---|---|---|
 | Full colour | **Primary. Use it by default**, on Off white, White and light photos. | [SVG](../assets/logos/within-logo-colour.svg) · [PNG](../assets/logos/png/within-logo-colour.png) |
 | Full colour inverted | White letters with the Magenta bracket. On Dark grey, Black and dark photos. | [SVG](../assets/logos/within-logo-colour-inverted.svg) · [PNG](../assets/logos/png/within-logo-colour-inverted.png) |
-| White | On Magenta, Dark grey, Black, the brush stroke and dark photos. | [SVG](../assets/logos/within-logo-white.svg) · [PNG](../assets/logos/png/within-logo-white.png) |
+| White | On Magenta, Dark grey, Black, the Magenta brush stroke and dark photos. | [SVG](../assets/logos/within-logo-white.svg) · [PNG](../assets/logos/png/within-logo-white.png) |
 | Black | Where only one colour is possible on a light background, such as one-colour print or a black-and-white document. | [SVG](../assets/logos/within-logo-black.svg) · [PNG](../assets/logos/png/within-logo-black.png) |
 | Magenta | Rarely used. | [SVG](../assets/logos/within-logo-magenta.svg) · [PNG](../assets/logos/png/within-logo-magenta.png) |
 
@@ -38,6 +38,7 @@ Measure the width from the left edge of the "w" to the right edge of the "n".
 | Magenta | White |
 | Dark grey, Black | Full colour inverted or White |
 | The Magenta brush stroke | White |
+| The Off white brush stroke | Full colour, Black or Magenta |
 | Light photos | Full colour, on a calm, even area |
 | Dark photos | Full colour inverted or White, on a calm, even area |
 
