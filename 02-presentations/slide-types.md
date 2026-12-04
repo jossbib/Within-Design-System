@@ -207,7 +207,7 @@ Use one or more team slides in a row with the same eyebrow, so they read as one 
 - **Use for:** a programme whose scope will be finalised later, such as in co-design.
 - **On it:**
   - eyebrow ("Top-line estimates") and title
-  - numbered phases in columns, each with a section heading, a short list of what's included at 8 pt, and a sub-total
+  - numbered phases in columns, each with a section heading, a short list of what’s included at 9 pt, and a sub-total
   - optional add-on
   - a divider, then the total range
   - a caveat line on what's included and excluded
