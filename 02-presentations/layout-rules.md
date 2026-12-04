@@ -236,7 +236,7 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 - Full bleed (see [Slide size and margins](#slide-size-and-margins)).
 - **Black and white** by default: a session photo on the cover, a general place on the closing slide.
 - **Full colour** or **Magenta duotone** when a metaphor image has been chosen for that client's deck, one that speaks to their brief.
-- **Closing slide layout:** the closing message top left, in the title position, in Proxima Nova Bold 33 pt White and kept within columns 1–5 (30–296 pt) so the lines stay short. The WITHIN contacts sit top right, starting at columns 7 and 10 (367.5 and 536 pt): name in Proxima Nova Bold 11 pt, email underneath in Gelasio 11 pt, both White. The website address goes bottom right, right-aligned to 690 pt, and the logo bottom left.
+- **Closing slide layout:** the closing message top left, in the title position, in Proxima Nova Bold 33 pt White and kept within columns 1–5 (30–296 pt) so the lines stay short. The WITHIN contacts sit top right, starting at columns 7 and 10 (367.5 and 536 pt): name in Proxima Nova Bold 11 pt, email underneath in Gelasio 12 pt, underlined, both White. The website address goes bottom right in Gelasio 12 pt, underlined, right-aligned to 690 pt, and the logo bottom left.
 - How to choose them, and the duotone treatment: [imagery.md → Photography: cover images](../01-foundations/imagery.md#photography-cover-images).
 
 ### Workshop and event photos
