@@ -273,7 +273,7 @@ The brush stroke is WITHIN's signature graphic. Use it where it does a job, neve
 - **Colour:** Magenta by default. Use the Off white stroke on a Magenta, Black, Dark grey or dark photo background. Never recolour a stroke yourself.
 - **Shape:** use one of the supplied stroke files in [assets/graphics/](../assets/graphics/). You can flip or mirror a stroke for variety. You can also stretch or condense it to frame its content, as long as it still reads as a brush stroke.
 - **Framing:** when a stroke frames text or a logo, everything sits fully inside the solid paint, never on the ragged edge. Leave the same space on every side that doesn't run off the slide, at least 24 pt, measured from the solid paint to the letters (cap height and baseline), not to the text box. Each stroke file has a ragged edge of a different depth (the bottom edge of `brush-stroke-magenta-01` is much deeper than its top), so check the space by eye. If a stroke can't frame the content evenly even when stretched, try the other stroke file.
-- **Bleed:** the stroke may run off **one edge** of the slide, never two. The corner label (use 4) is the one exception: it crosses a corner.
+- **Bleed:** the stroke may run off **one edge** of the slide, never two. Where it runs off, the solid paint meets the edge flush: move or stretch the stroke so its ragged end sits fully outside the slide. The corner label (use 4) is the one exception: it crosses a corner.
 - **One per slide.** Two strokes can overlap only when they read as a single shape, as on a logo wall.
 
 **There are four uses.** They're described with the Magenta stroke. On the Off white stroke, swap the White text and logos for the colours under "On the stroke" below.
@@ -283,7 +283,7 @@ The brush stroke is WITHIN's signature graphic. Use it where it does a job, neve
    - optional subtitle in Proxima Nova Bold 18 pt
    - optional date in Gelasio Regular 9 pt, written in full, for example "10th November 2026"
 2. **Behind a client logo** on case study slides. Sized to fill one third, top on the content line (about 104 pt), with the logo in White.
-3. **Behind a logo wall.** Two strokes turned to run vertically, overlapping so that they read as one large stroke, filling the right half of the slide (from about 330 pt to the 690 pt margin), with two columns of White logos centred on them. Let them end at different lengths so the bottom edge stays ragged. They bleed off the top or the bottom, not both.
+3. **Behind a logo wall.** Two strokes turned to run vertically, overlapping so that they read as one large stroke, filling the right half of the slide (from about 330 pt to the 690 pt margin), with two columns of White logos centred on them. Let them end at different lengths so the bottom edge stays ragged. They bleed off the top or the bottom, not both. Keep the last logo at least 24 pt from the end of the paint; stretch the stroke or use fewer logos if it doesn't fit.
 4. **Corner label** on a cover. A short stroke, condensed to fit the label with even space around it, set diagonally across the top-right corner so that no corner of the stroke pokes back into the slide, carrying a one- or two-word status such as "Adapted scope". Text in Proxima Nova Bold 12 pt, White, capitals, following the angle of the stroke.
 
 **On the stroke:** Proxima Nova Bold text and logos only, plus the cover date. No body text, no italics.
