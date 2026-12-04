@@ -96,6 +96,8 @@ Otherwise, leave it out.
 - Sentence case, no full stop.
 - One line on standard slides. In the title-plus-picture layout it can wrap onto up to four lines in columns 1–4.
 
+**Confidential label (optional, covers only):** "Confidential" in the eyebrow position, top left: Proxima Nova Bold 12 pt, top of the text at about 27 pt. White on dark photos and Magenta, Black on light photos. Use it when the deck contains pricing or client information.
+
 **Intro line (optional):** a sentence or two that frames the slide can sit to the right of the title, starting at column 4 (199 pt). Set it in Gelasio 10 pt, lined up with the top of the title.
 
 **Main content starts at about 100 pt** from the top on every slide, whatever is underneath.
@@ -108,7 +110,7 @@ The footer sits in the strip below 376 pt. It has two parts, both in Gelasio Reg
 
 - Text: `© WITHIN LTD. 2026, All Rights Reserved.` Update the year each January.
 - 5 pt, left-aligned at the 30 pt margin, top of the text at about 387 pt.
-- Black (#1B1212) on light backgrounds; White on photos and magenta.
+- Black (#1B1212) on light backgrounds and light photos; White on dark photos and Magenta. It must stay readable, so check it against the photo behind it.
 
 **Page number:** every slide except the cover and the closing slide.
 
@@ -125,7 +127,7 @@ Proxima Nova Bold is used for headings and labels. Gelasio is used for everythin
 | Cover title | Proxima Nova Bold | 72 pt (60 pt if long; 44 pt for a two-line title on the brush stroke) | White or Magenta | "Introducing WITHIN" |
 | Cover subtitle on the brush stroke | Proxima Nova Bold | 18 pt | White | "Towards a co-created solution" |
 | Cover date | Gelasio Regular | 9 pt | White | "10th November 2026" |
-| Closing title | Proxima Nova Bold | 33 pt | White | "We'd love to work with you!" |
+| Closing title | Proxima Nova Bold | 33 pt, top left in columns 1–5 | White | "We'd love to work with you!" |
 | Slide title | Proxima Nova Bold | 28 pt | Black | "What we heard from you" |
 | Subheading | Proxima Nova Bold | 16 pt | Black | "The challenge", "Impact" |
 | Name on a card | Proxima Nova Bold | 14 pt | Magenta | "Phil Burgess" |
@@ -158,6 +160,8 @@ Set these in Google Slides under Format → Line & paragraph spacing → Custom 
 |---|---|---|
 | Titles and headings (Proxima Nova Bold) | 0.8 | None |
 | Body text, lists and quotes (Gelasio) | 1.15 | 8 pt |
+
+**Outside Google Slides** (CSS, Figma and other tools), set line height from the font size instead. Google Slides multiplies its line spacing by the font's own line height, so 0.8 comes out at about **0.96 × the font size** for Proxima Nova Bold and 1.15 at about **1.4 × the font size** for Gelasio.
 
 **Cover titles inside the brush stroke** can be set tighter than 0.8 so they fit within the band.
 
@@ -225,11 +229,14 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 
 **All photos:** square corners, no drop shadow, border or effect. Crop to fit the space; never stretch or squash a photo.
 
+**Screenshots of the work** (decks, documents, outputs) are the exception: give them 8 px rounded corners, like cards, so they read as objects placed on the slide.
+
 ### Cover and closing photos
 
 - Full bleed (see [Slide size and margins](#slide-size-and-margins)).
 - **Black and white** by default: a session photo on the cover, a general place on the closing slide.
 - **Full colour** or **Magenta duotone** when a metaphor image has been chosen for that client's deck, one that speaks to their brief.
+- **Closing slide layout:** the closing message top left, in the title position, in Proxima Nova Bold 33 pt White and kept within columns 1–5 (30–296 pt) so the lines stay short. The WITHIN contacts sit top right, starting at columns 7 and 10 (367.5 and 536 pt): name in Proxima Nova Bold 11 pt, email underneath in Gelasio 11 pt, both White. The website address goes bottom right, right-aligned to 690 pt, and the logo bottom left.
 - How to choose them, and the duotone treatment: [imagery.md → Photography: cover images](../01-foundations/imagery.md#photography-cover-images).
 
 ### Workshop and event photos
@@ -248,21 +255,22 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 
 - **Black and white**, cropped square, head and shoulders.
 - Every headshot on a slide is the same size, and they line up along the top.
-- **In a card:** about 153 pt square, below the name and job title. Cards sit in thirds.
+- **In a card:** 153 pt square, below the name and job title. The card wraps the headshot with the same padding on each side (about 8.5 pt), so it's about 170 pt wide. Cards sit side by side in a row from the left margin, 10 pt apart; they don't need to fill the thirds.
 - **Beside a bio:** about 96 pt square with no card, the name and job title to its right and the bio underneath. Each person takes one third.
 
 ### Case study images
 
 - One image per third (columns 1–4, 5–8, 9–12), about 208 pt wide.
 - Tops line up on the main content line (about 104 pt), with a subheading and text underneath.
-- Use the client's logo in the first third, then visuals from the work, such as screenshots of outputs.
+- Use the client's logo in the first third, on the brush stroke and centred within its paint, then visuals from the work, such as screenshots of outputs. Screenshots have 8 px rounded corners.
 
 ## Brush stroke
 
 The brush stroke is WITHIN's signature graphic. Use it where it does a job, never as decoration. The general rules are in [imagery.md → Brand graphics: brushes](../01-foundations/imagery.md#brand-graphics-brushes).
 
 - **Colour:** Magenta by default. Use the Off white stroke on a Magenta, Black, Dark grey or dark photo background. Never recolour a stroke yourself.
-- **Shape:** use one of the supplied stroke files in [assets/graphics/](../assets/graphics/). You can flip or mirror a stroke for variety, but never squash or stretch it out of proportion.
+- **Shape:** use one of the supplied stroke files in [assets/graphics/](../assets/graphics/). You can flip or mirror a stroke for variety. You can also stretch or condense it to frame its content, as long as it still reads as a brush stroke.
+- **Framing:** when a stroke frames text or a logo, everything sits fully inside the solid paint, never on the ragged edge. Leave the same space on every side that doesn't run off the slide, at least 24 pt.
 - **Bleed:** the stroke may run off **one edge** of the slide, never two. The corner label (use 4) is the one exception: it crosses a corner.
 - **One per slide.** Two strokes can overlap only when they read as a single shape, as on a logo wall.
 
@@ -273,8 +281,8 @@ The brush stroke is WITHIN's signature graphic. Use it where it does a job, neve
    - optional subtitle in Proxima Nova Bold 18 pt
    - optional date in Gelasio Regular 9 pt, written in full, for example "10th November 2026"
 2. **Behind a client logo** on case study slides. Sized to fill one third, top on the content line (about 104 pt), with the logo in White.
-3. **Behind a logo wall.** Turned to run vertically behind client logos in columns 7–12, with the logos in White. It bleeds off the top or the bottom, not both.
-4. **Corner label** on a cover. A short stroke set diagonally across the top-right corner, carrying a one- or two-word status such as "Adapted scope". Text in Proxima Nova Bold 12 pt, White, capitals, following the angle of the stroke.
+3. **Behind a logo wall.** Two strokes turned to run vertically side by side, filling the right half of the slide (from about 330 pt to the 690 pt margin), with two columns of White logos centred on them. They read as one shape. They bleed off the top or the bottom, not both.
+4. **Corner label** on a cover. A short stroke, condensed to fit the label with even space around it, set diagonally across the top-right corner so that no corner of the stroke pokes back into the slide, carrying a one- or two-word status such as "Adapted scope". Text in Proxima Nova Bold 12 pt, White, capitals, following the angle of the stroke.
 
 **On the stroke:** Proxima Nova Bold text and logos only, plus the cover date. No body text, no italics.
 
@@ -289,13 +297,13 @@ There are two chart patterns: the **week-by-week plan** and the **roadmap (Gantt
 
 | Mark | Style | Means |
 |---|---|---|
-| Dashed arrow | Magenta, 1 px, dashed, with an arrowhead | Progress over time: stages moving forward, or work that carries on past the edge of the chart |
-| Bar | Magenta, 11 pt tall, rounded ends | Joint activity (WITHIN with the client) |
-| Bar | Blue, 11 pt tall, rounded ends | Activity owned by the client, such as a decision |
+| Dashed arrow | Magenta, 1 px, dashed, ending in a small filled triangle | Progress over time: stages moving forward, or work that carries on past the edge of the chart |
+| Bar | Magenta, 11 pt tall, corners rounded about 2 pt | Joint activity (WITHIN with the client) |
+| Bar | Blue, 11 pt tall, corners rounded about 2 pt | Activity owned by the client, such as a decision |
 | Diamond | Magenta, about 14 pt | A key session or milestone |
-| Band | Mid grey, rounded, behind the rows | A period when nothing happens, such as holidays |
-| Zone | White block, rounded, behind the rows | The period that matters most, such as the launch quarter. Label it in Proxima Nova Bold 9 pt Magenta with a dashed arrow above. Use White blocks to mark out different zones |
-| Lines | Mid grey, 1 px. Columns solid, rows dotted. Inside a White zone, column lines switch to Off white so they stay subtle | Structure only |
+| Band | Mid grey, corners rounded about 4 pt, from the top row line to the bottom one | A period when nothing happens, such as holidays |
+| Zone | White block, square corners, from just above the time labels to the bottom row line, so it frames them | The period that matters most, such as the launch quarter. Label it in Proxima Nova Bold 9 pt Magenta, centred above the zone, with a dashed arrow between the label and the zone. Use White blocks to mark out different zones |
+| Lines | Mid grey, 1 px. Columns solid, rows dashed, with a line above the first row as well as under every row. Inside a White zone, column lines switch to Off white so they stay subtle | Structure only |
 
 ### Week-by-week plan
 
@@ -310,7 +318,7 @@ There are two chart patterns: the **week-by-week plan** and the **roadmap (Gantt
 ### Roadmap (Gantt) chart
 
 - **Row labels** in columns 1–3 (30–209 pt), Gelasio 9 pt Black. Start the key row's label with a Magenta word, such as "Launch:".
-- **Time columns** fill the rest of the width to 690 pt, all equal widths. Labels in Proxima Nova Bold 10 pt Dark grey, centred over each column.
+- **Time columns** fill the rest of the width to 690 pt, all equal widths. Labels in Proxima Nova Bold 10 pt Dark grey, centred over each column, just above the top row line.
 - **Rows** are about 21.6 pt tall, one item per row, in date order.
 - **Legend** along the bottom, ending at the 376 pt line and starting where the time columns start: Gelasio 8 pt Dark grey, with a small swatch of each mark. Include every mark used on the chart.
 - **Caveat line** (optional), such as "Indicative · to agree together in co-design": bottom-left, in the same style as the legend.
@@ -344,7 +352,7 @@ A quick check before a deck goes out. Most of these repeat rules above.
 
 **Images and graphics**
 
-- Stretching or squashing photos, the logo or the brush stroke.
+- Stretching or squashing photos or the logo. A brush stroke may be stretched only to frame its content (see [Brush stroke](#brush-stroke)).
 - Shadows, borders or effects on photos, text or logos.
 - The logo on content slides, or smaller than 1.97 × 0.95 cm.
 - The brush stroke bleeding off more than one edge (except the corner label).

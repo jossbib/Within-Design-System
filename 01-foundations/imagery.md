@@ -13,7 +13,7 @@ The brush stroke is WITHIN's signature graphic: a hand-painted stroke with visib
 | Magenta (primary) | Off white, White, light photos, dark photos | White Proxima Nova Bold. White logo. |
 | Off white | Magenta, Black, Dark grey, dark photos | Black or Magenta Proxima Nova Bold. Full colour, Black or Magenta logo. |
 
-- **Use only the files in the folder.** You can flip, mirror or rotate a stroke, but never stretch, squash or recolour it, or add a shadow, outline or other effect. Don't draw new strokes or make them with AI tools or CSS. A new version is added to the folder first, then used.
+- **Use only the files in the folder.** You can flip, mirror or rotate a stroke, and stretch or condense it to frame its content (see [layout-rules.md → Brush stroke](../02-presentations/layout-rules.md#brush-stroke)). Never recolour it, or add a shadow, outline or other effect. Don't draw new strokes or make them with AI tools or CSS. A new version is added to the folder first, then used.
 - **One per page, screen, card or slide.** Two strokes can overlap only when they read as a single shape.
 - **Edges:** a stroke can run off one edge, never two. The corner label is the one exception: it crosses a corner, so it runs off two.
 - **On the stroke:** headings, short labels and logos only. No body text, no italics.
@@ -112,7 +112,7 @@ Files: the full set, already in the brand style, is in [assets/icons/lucide/](..
 **Brush strokes**
 
 - Strokes that aren't in the assets folder, including ones drawn by hand or made with AI or CSS.
-- Recolouring, stretching or adding effects to a stroke.
+- Recolouring a stroke or adding effects to it. Stretching it for any reason other than framing its content.
 - More than one stroke per page, or a stroke running off two edges (except the corner label).
 - Body text or italics on a stroke.
 

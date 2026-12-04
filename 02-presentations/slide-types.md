@@ -46,7 +46,7 @@ Every deck starts with **one** cover. Choose the one that fits the deck.
 - **On it:**
   - the title on the Magenta brush stroke band (use 1 in [Brush stroke](layout-rules.md#brush-stroke))
   - optional subtitle and date on the stroke
-  - "Confidential" in the top-left corner when the deck is for one client
+  - optional "Confidential" label top left, when the deck contains pricing or client information
   - the logo, bottom left
 - **Variants:**
   - **Slide 1, client proposal:** client and project name as the title (up to two lines), a one-line subtitle and the date.
@@ -64,7 +64,7 @@ Every deck starts with **one** cover. Choose the one that fits the deck.
   - the title directly on the photo, no brush stroke band: Magenta on light photos, White on dark ones and on duotone
   - a lead paragraph of one or two sentences under the title, in Gelasio
   - optional corner label (use 4 in [Brush stroke](layout-rules.md#brush-stroke)), such as "Adapted scope", when the deck replaces an earlier version
-  - "Confidential" top left, and the logo bottom left
+  - optional "Confidential" label top left, and the logo bottom left
 - **Text limits:** title up to two lines; lead paragraph up to two lines; corner label one or two words.
 
 ### Cover: Magenta statement
@@ -76,7 +76,7 @@ Every deck starts with **one** cover. Choose the one that fits the deck.
 - **On it:**
   - the statement in Proxima Nova Bold, White, one line
   - a short heading in Proxima Nova Bold and one line of Gelasio at 18 pt or larger underneath, both White
-  - "Confidential" top left, and the White logo bottom left
+  - optional "Confidential" label top left, and the White logo bottom left
 - **Text limits:** statement one line, a few words; supporting text one line.
 - **Spelling:** the template's "Behaviors > Values" is the client's own wording, so it keeps its US spelling. Write your own statements in UK English.
 
@@ -169,7 +169,7 @@ Use one or more team slides in a row with the same eyebrow, so they read as one 
 **Template slide 14.** Three people, with headshots, on cards.
 
 - **Use for:** the lead team, when a name and role are enough.
-- **On it:** eyebrow, title, and three White cards in thirds, each with a name (Magenta), job title and square black-and-white headshot.
+- **On it:** eyebrow, title, and three White cards side by side, each with a name (Magenta), job title and square black-and-white headshot.
 - **Text limits:** three people; name and job title one line each.
 - **Rules:** [Cards and drop shadows](layout-rules.md#cards-and-drop-shadows) and [People photos](layout-rules.md#people-photos-headshots).
 
