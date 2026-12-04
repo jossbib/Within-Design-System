@@ -32,7 +32,7 @@ The last column ends at 690 pt.
 - **Title plus picture:** title and caption in columns 1–4, photos or logos in columns 5–12.
 - **Text beside cards:** a supporting paragraph can sit in columns 8–12 (424–690 pt).
 
-**Cards can break the grid.** Cards are meant to feel like physical objects placed on the slide, so their widths don't need to match the columns. Keep their outer edges inside the margins, and leave 10 pt between cards. See [Cards and drop shadows](#cards-and-drop-shadows).
+**Cards can break the grid.** Cards are meant to feel like physical objects placed on the slide, so their widths don't need to match the columns. Keep their outer edges inside the margins, and leave 12 pt between cards. See [Cards and drop shadows](#cards-and-drop-shadows).
 
 ## Spacing
 
@@ -48,7 +48,7 @@ Use four steps of spacing. **The more closely two things are related, the smalle
 **Fixed spacing set elsewhere:**
 
 - Main content starts at about 100 pt and stops at 376 pt (see [Title area](#title-area) and [Slide size and margins](#slide-size-and-margins)).
-- **Between cards:** 10 pt, always, so each card's shadow stays clear of the next.
+- **Between cards:** 12 pt, always, so each card's shadow stays clear of the next.
 - **Inside cards:** about 9 pt padding.
 - **After each paragraph:** 8 pt (see [Line spacing](#line-spacing)).
 
@@ -126,7 +126,7 @@ Proxima Nova Bold is used for headings and labels. Gelasio is used for everythin
 
 | Role | Font | Size | Colour | Example |
 |---|---|---|---|---|
-| Cover title | Proxima Nova Bold | 72 pt (60 pt if long; 44 pt for a two-line title on the brush stroke) | White or Magenta | "Introducing WITHIN" |
+| Cover title | Proxima Nova Bold | 72 pt (60 pt if long or on the brush stroke; 44 pt only for a title that won't fit on two lines at 60 pt) | White or Magenta | "Introducing WITHIN" |
 | Cover subtitle on the brush stroke | Proxima Nova Bold | 18 pt | White | "Towards a co-created solution" |
 | Cover date | Gelasio Regular | 9 pt | White | "10th November 2026" |
 | Closing title | Proxima Nova Bold | 33 pt, top left in columns 1–5 | White | "We'd love to work with you!" |
@@ -257,7 +257,7 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 
 - **Black and white**, cropped square, head and shoulders.
 - Every headshot on a slide is the same size, and they line up along the top.
-- **In a card:** 153 pt square, below the name and job title. The card wraps the headshot with the same padding on each side (about 8.5 pt), so it's about 170 pt wide. Cards sit side by side in a row from the left margin, 10 pt apart; they don't need to fill the thirds.
+- **In a card:** 153 pt square, below the name and job title. The card wraps the headshot with the same padding on each side (about 8.5 pt), so it's about 170 pt wide. Cards sit side by side in a row from the left margin, 12 pt apart; they don't need to fill the thirds.
 - **Beside a bio:** about 96 pt square with no card, the name and job title to its right and the bio underneath. Each person takes one third.
 
 ### Case study images
@@ -279,7 +279,7 @@ The brush stroke is WITHIN's signature graphic. Use it where it does a job, neve
 **There are four uses.** They're described with the Magenta stroke. On the Off white stroke, swap the White text and logos for the colours under "On the stroke" below.
 
 1. **Cover title band.** Runs off the left edge and ends the same distance past the content as the space above and below it (see Framing), around the vertical middle of the slide. A short title gives a short band. Everything on it starts on the 30 pt margin, in White:
-   - title in Proxima Nova Bold: 60 pt, or 44 pt for a two-line title
+   - title in Proxima Nova Bold: 60 pt, on one or two lines; drop to 44 pt only when a longer title, such as a client and project name, won't fit on two lines at 60 pt
    - optional subtitle in Proxima Nova Bold 18 pt
    - optional date in Gelasio Regular 9 pt, written in full, for example "10th November 2026"
 2. **Behind a client logo** on case study slides. Sized to fill one third, top on the content line (about 104 pt), with the logo in White.
