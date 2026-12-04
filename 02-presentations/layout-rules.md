@@ -52,6 +52,8 @@ Use four steps of spacing. **The more closely two things are related, the smalle
 - **Inside cards:** about 9 pt padding.
 - **After each paragraph:** 8 pt (see [Line spacing](#line-spacing)).
 
+**Pin every element to another.** Each element should share an edge, a top or a baseline with at least one other element, so nothing floats. Text that sits beside other text lines up on its baseline: an intro line beside the title, a value beside its label.
+
 ## Cards and drop shadows
 
 **Cards** are white (#FFFFFF) rounded rectangles on the Off white background. Use them to hold one self-contained item: a person, a quote or a timeline icon.
@@ -98,7 +100,7 @@ Otherwise, leave it out.
 
 **Confidential label (optional, covers only):** "Confidential" in the eyebrow position, top left: Proxima Nova Bold 12 pt, top of the text at about 27 pt. White on dark photos and Magenta, Black on light photos. Use it when the deck contains pricing or client information.
 
-**Intro line (optional):** a sentence or two that frames the slide can sit to the right of the title, starting at column 4 (199 pt). Set it in Gelasio 10 pt, lined up with the top of the title.
+**Intro line (optional):** a sentence or two that frames the slide can sit to the right of the title, starting at column 4 (199 pt). Set it in Gelasio 10 pt, with its first line on the title's baseline.
 
 **Main content starts at about 100 pt** from the top on every slide, whatever is underneath.
 
@@ -208,7 +210,7 @@ If more than about a fifth of the text on a slide is Magenta, it has stopped hig
 
 ### Secondary colours
 
-- **Mid grey (#DFDCD1):** thin divider lines and chart gridlines (1 px, the finest weight in Google Slides) and background bands in charts, such as holiday periods. Not for text.
+- **Mid grey (#DFDCD1):** thin divider lines and chart gridlines (0.375–0.75 pt, see [Charts and data](#charts-and-data)) and background bands in charts, such as holiday periods. Not for text.
 - **Green (#1AEA7B) and Blue (#61B5FF):** to group items by department, for example names from a different team, as text on White cards. Use them sparingly, about once per deck. Both fail contrast, so keep them to short labels such as names, never running text (see [colours.md](../01-foundations/colours.md#slides-only)).
 - **Blue (#61B5FF) in charts:** for activity that belongs to the client rather than WITHIN.
 - **Yellow (#FFFC5D):** diagrams and illustrations only, as a fill with Black text on it. Not for text or backgrounds. Never use a Yellow shape on its own on Off white or White, because it almost disappears.
@@ -261,7 +263,7 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 ### Case study images
 
 - One image per third (columns 1–4, 5–8, 9–12), about 208 pt wide.
-- Tops line up on the main content line (about 104 pt), with a subheading and text underneath.
+- Tops line up on the main content line (about 104 pt), with a subheading and text underneath. Leave at least the 15 pt gutter between the bottom of an image and its subheading, the same in every third.
 - Use the client's logo in the first third, on the brush stroke and centred within its paint, then visuals from the work, such as screenshots of outputs. Screenshots have 8 px rounded corners.
 
 ## Brush stroke
@@ -270,18 +272,18 @@ The brush stroke is WITHIN's signature graphic. Use it where it does a job, neve
 
 - **Colour:** Magenta by default. Use the Off white stroke on a Magenta, Black, Dark grey or dark photo background. Never recolour a stroke yourself.
 - **Shape:** use one of the supplied stroke files in [assets/graphics/](../assets/graphics/). You can flip or mirror a stroke for variety. You can also stretch or condense it to frame its content, as long as it still reads as a brush stroke.
-- **Framing:** when a stroke frames text or a logo, everything sits fully inside the solid paint, never on the ragged edge. Leave the same space on every side that doesn't run off the slide, at least 24 pt.
+- **Framing:** when a stroke frames text or a logo, everything sits fully inside the solid paint, never on the ragged edge. Leave the same space on every side that doesn't run off the slide, at least 24 pt, measured from the solid paint to the letters (cap height and baseline), not to the text box. Each stroke file has a ragged edge of a different depth (the bottom edge of `brush-stroke-magenta-01` is much deeper than its top), so check the space by eye. If a stroke can't frame the content evenly even when stretched, try the other stroke file.
 - **Bleed:** the stroke may run off **one edge** of the slide, never two. The corner label (use 4) is the one exception: it crosses a corner.
 - **One per slide.** Two strokes can overlap only when they read as a single shape, as on a logo wall.
 
 **There are four uses.** They're described with the Magenta stroke. On the Off white stroke, swap the White text and logos for the colours under "On the stroke" below.
 
-1. **Cover title band.** Runs off the left edge and ends between about halfway and four-fifths of the way across, around the vertical middle of the slide. Everything on it starts on the 30 pt margin, in White:
+1. **Cover title band.** Runs off the left edge and ends the same distance past the content as the space above and below it (see Framing), around the vertical middle of the slide. A short title gives a short band. Everything on it starts on the 30 pt margin, in White:
    - title in Proxima Nova Bold: 60 pt, or 44 pt for a two-line title
    - optional subtitle in Proxima Nova Bold 18 pt
    - optional date in Gelasio Regular 9 pt, written in full, for example "10th November 2026"
 2. **Behind a client logo** on case study slides. Sized to fill one third, top on the content line (about 104 pt), with the logo in White.
-3. **Behind a logo wall.** Two strokes turned to run vertically side by side, filling the right half of the slide (from about 330 pt to the 690 pt margin), with two columns of White logos centred on them. They read as one shape. They bleed off the top or the bottom, not both.
+3. **Behind a logo wall.** Two strokes turned to run vertically, overlapping so that they read as one large stroke, filling the right half of the slide (from about 330 pt to the 690 pt margin), with two columns of White logos centred on them. Let them end at different lengths so the bottom edge stays ragged. They bleed off the top or the bottom, not both.
 4. **Corner label** on a cover. A short stroke, condensed to fit the label with even space around it, set diagonally across the top-right corner so that no corner of the stroke pokes back into the slide, carrying a one- or two-word status such as "Adapted scope". Text in Proxima Nova Bold 12 pt, White, capitals, following the angle of the stroke.
 
 **On the stroke:** Proxima Nova Bold text and logos only, plus the cover date. No body text, no italics.
@@ -297,17 +299,17 @@ There are two chart patterns: the **week-by-week plan** and the **roadmap (Gantt
 
 | Mark | Style | Means |
 |---|---|---|
-| Dashed arrow | Magenta, 1 px, dashed, ending in a small filled triangle | Progress over time: stages moving forward, or work that carries on past the edge of the chart |
+| Dashed arrow | Magenta, 0.75 pt, dashed, ending in a small filled triangle | Progress over time: stages moving forward, or work that carries on past the edge of the chart |
 | Bar | Magenta, 11 pt tall, corners rounded about 2 pt | Joint activity (WITHIN with the client) |
 | Bar | Blue, 11 pt tall, corners rounded about 2 pt | Activity owned by the client, such as a decision |
 | Diamond | Magenta, about 14 pt | A key session or milestone |
 | Band | Mid grey, corners rounded about 4 pt, from the top row line to the bottom one | A period when nothing happens, such as holidays |
 | Zone | White block, square corners, from just above the time labels to the bottom row line, so it frames them | The period that matters most, such as the launch quarter. Label it in Proxima Nova Bold 9 pt Magenta, centred above the zone, with a dashed arrow between the label and the zone. Use White blocks to mark out different zones |
-| Lines | Mid grey, 1 px. Columns solid, rows dashed, with a line above the first row as well as under every row. Inside a White zone, column lines switch to Off white so they stay subtle | Structure only |
+| Lines | Mid grey. Columns solid, 0.5 pt; rows finely dashed, 0.375 pt, so they stay subtle; with a line above the first row as well as under every row. Inside a White zone, column lines switch to Off white so they stay subtle | Structure only |
 
 ### Week-by-week plan
 
-- **Columns:** one per week, using the sixths of the grid (30, 142.5, 255, 367.5, 480, 592.5 pt), split by 1 px Mid grey lines from the content line down to the bottom edge.
+- **Columns:** one per week, using the sixths of the grid (30, 142.5, 255, 367.5, 480, 592.5 pt), split by 0.75 pt Mid grey lines from the content line down to the bottom edge.
 - **Week label:** Proxima Nova Bold 12 pt, Black, at the top of each column.
 - **Progress arrow:** dashed Magenta, under the week labels, one arrow per stage.
 - **Stage:** number in Proxima Nova Bold 18 pt Magenta, name underneath in Proxima Nova Bold 8 pt Black.
@@ -317,7 +319,7 @@ There are two chart patterns: the **week-by-week plan** and the **roadmap (Gantt
 
 ### Roadmap (Gantt) chart
 
-- **Row labels** in columns 1–3 (30–209 pt), Gelasio 9 pt Black. Start the key row's label with a Magenta word, such as "Launch:".
+- **Row labels** in columns 1–3 (30–209 pt), Gelasio 9 pt Black. Start the key row's label with a word in Gelasio Bold, such as "Launch:".
 - **Time columns** fill the rest of the width to 690 pt, all equal widths. Labels in Proxima Nova Bold 10 pt Dark grey, centred over each column, just above the top row line.
 - **Rows** are about 21.6 pt tall, one item per row, in date order.
 - **Legend** along the bottom, ending at the 376 pt line and starting where the time columns start: Gelasio 8 pt Dark grey, with a small swatch of each mark. Include every mark used on the chart.
@@ -326,7 +328,7 @@ There are two chart patterns: the **week-by-week plan** and the **roadmap (Gantt
 ## Dividers
 
 - **Purpose:** use a divider only to set a total or conclusion apart from the detail above it, such as fees or total investment. Separate ordinary sections with space, not lines.
-- **Style:** Mid grey, 1 px, solid, horizontal.
+- **Style:** Mid grey, 0.75 pt, solid, horizontal.
 - **Width:** full width, margin to margin (30–690 pt), even when the content above is split into columns.
 - **Spacing:** equal space above and below, at least 15 pt (the grid gutter).
 - **One per slide.** The column lines in charts and timelines don't count (see [Charts and data](#charts-and-data)).
