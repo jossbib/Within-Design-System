@@ -2,7 +2,7 @@
 
 WITHIN's design decisions, written down as plain text files that both people and AI tools can read.
 
-> **Status: in progress.** The slide layout rules, colours, typography, logos, imagery and the asset files are complete (first version). The other presentation files are still to come. Sections marked “To be added” are placeholders.
+> **Status: in progress.** The slide layout rules, slide types, colours, typography, logos, imagery and the asset files are complete (first version). The AI prompts file is still to come. Sections marked “To be added” are placeholders.
 
 ## What this is
 
@@ -54,7 +54,7 @@ The brand book in Google Slides shows what the brand looks like. These files des
 | [typography.md](01-foundations/typography.md) | Fonts and text styles | Complete (first version) |
 | [imagery.md](01-foundations/imagery.md) | Brand graphics, photography and icons | Complete (first version) |
 | [layout-rules.md](02-presentations/layout-rules.md) | Spacing, text limits and layout rules for slides | Complete (first version) |
-| [slide-types.md](02-presentations/slide-types.md) | The slides in the template and when to use each | Not started |
+| [slide-types.md](02-presentations/slide-types.md) | The slides in the template and when to use each | Complete (first version) |
 | [ai-prompts.md](02-presentations/ai-prompts.md) | Ready-made prompts for building slides with AI | Not started |
 | [web-components.md](03-digital-web/web-components.md) | Website rules | Later phase |
 | [print-specs.md](04-print/print-specs.md) | Print rules | Later phase |
