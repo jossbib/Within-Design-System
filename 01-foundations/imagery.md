@@ -68,7 +68,7 @@ A cover image sets the tone before anyone reads a word. It's used full bleed on 
 - **One clear idea,** so the reader gets it in a second. It should link to the brief, not just look nice.
 - **Real photography** of nature, places or people in action. No illustrations, 3D renders or text in the image.
 - **No recognisable faces or brands.**
-- **Calm space for the title,** usually the left half, so the title, brush stroke and logo sit on an even area. White title on dark photos, Magenta on light ones.
+- **Calm space on the left for the title.** Cover text always sits on the left, left-aligned from the margin, so the title, brush stroke and logo sit on an even area. If the image clashes with the text, choose or crop a different image; never move the text. White title on dark photos, Magenta on light ones.
 - **Licensed stock photos are fine.** Don't generate cover images with AI tools.
 
 **Magenta duotone:** for metaphor images only. The photo is mapped from Black in the shadows to Magenta in the highlights, with no other colours. Titles and the logo on it are White.

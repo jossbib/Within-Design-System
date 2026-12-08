@@ -61,7 +61,7 @@ Every deck starts with **one** cover. Choose the one that fits the deck.
 - **Use for:** a proposal with a clear theme, such as renewal or growth.
 - **Background:** a full-bleed metaphor image in colour or Magenta duotone (see [imagery.md → Photography: cover images](../01-foundations/imagery.md#photography-cover-images)).
 - **On it:**
-  - the title directly on the photo, no brush stroke band: Magenta on light photos, White on dark ones and on duotone
+  - the title directly on the photo, on the left, no brush stroke band: Magenta on light photos, White on dark ones and on duotone
   - a lead paragraph of one or two sentences under the title, in Gelasio
   - optional corner label (use 4 in [Brush stroke](layout-rules.md#brush-stroke)), such as "Adapted scope", when the deck replaces an earlier version
   - optional "Confidential" label top left, and the logo bottom left

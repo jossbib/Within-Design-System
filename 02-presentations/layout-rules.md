@@ -236,6 +236,7 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 ### Cover and closing photos
 
 - Full bleed (see [Slide size and margins](#slide-size-and-margins)).
+- **Cover text always sits on the left,** left-aligned from the 30 pt margin, whatever the photo. If the photo clashes with the text, change or crop the photo, not the text position.
 - **Black and white** by default: a session photo on the cover, a general place on the closing slide.
 - **Full colour** or **Magenta duotone** when a metaphor image has been chosen for that client's deck, one that speaks to their brief.
 - **Closing slide layout:** the closing message top left, in the title position, in Proxima Nova Bold 33 pt White and kept within columns 1–5 (30–296 pt) so the lines stay short. The WITHIN contacts sit top right, starting at columns 7 and 10 (367.5 and 536 pt): name in Proxima Nova Bold 11 pt, email underneath in Gelasio 12 pt, underlined, both White. The website address goes bottom right in Gelasio 12 pt, underlined, right-aligned to 690 pt, and the logo bottom left.
