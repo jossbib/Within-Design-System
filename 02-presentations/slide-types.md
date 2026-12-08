@@ -2,7 +2,7 @@
 
 The slides available in the template, what each one is for and what goes on it.
 
-> **Status: complete (first version).** Written from the signed-off slides (1–19) in the [slides template](https://docs.google.com/presentation/d/12cLMgwcRBp7VKIyOsD7nw_SfdtX-6VomW4JtgKs-3xc/edit). This file says _which_ slide to use and _what_ goes on it. Sizes, colours and positions are in [layout-rules.md](layout-rules.md) and are not repeated here.
+> **Status: complete (first version).** Written from the signed-off slides (1–19) in the [slides template](https://docs.google.com/presentation/d/12cLMgwcRBp7VKIyOsD7nw_SfdtX-6VomW4JtgKs-3xc/edit). This file says which slide to use and what goes on it. Sizes, colours and positions are in [layout-rules.md](layout-rules.md) and are not repeated here.
 
 ## How to use this file
 

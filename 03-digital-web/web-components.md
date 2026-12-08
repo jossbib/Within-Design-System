@@ -6,20 +6,20 @@ How the brand rules apply on the website and other digital channels.
 
 ## Colours on screen
 
-_To be added._
+To be added.
 
 ## Fonts on screen
 
-_To be added._
+To be added.
 
 ## Components
 
-_To be added: buttons, links, forms, cards and other repeated elements._
+To be added: buttons, links, forms, cards and other repeated elements.
 
 ## Images on the web
 
-_To be added: sizes, formats and cropping._
+To be added: sizes, formats and cropping.
 
 ## Email and social media
 
-_To be confirmed: whether these are needed._
+To be confirmed: whether these are needed.

@@ -28,16 +28,16 @@ Things to check when confirming them:
 
 ## Fonts in print
 
-_To be added: minimum text sizes._
+To be added: minimum text sizes.
 
 ## Logo in print
 
-_To be added: minimum size and file formats._
+To be added: minimum size and file formats.
 
 ## File set-up
 
-_To be added: bleed, margins, image resolution and export settings._
+To be added: bleed, margins, image resolution and export settings.
 
 ## Paper and finishes
 
-_To be confirmed: whether these are needed._
+To be confirmed: whether these are needed.

@@ -2,7 +2,7 @@
 
 WITHIN's design decisions, written down as plain text files that both people and AI tools can read.
 
-> **Status: in progress.** The slide layout rules, slide types, colours, typography, logos, imagery and the asset files are complete (first version). The AI prompts file is still to come. Sections marked “To be added” are placeholders.
+> **Status: in progress.** The slide layout rules, slide types, AI prompts, colours, typography, logos, imagery and the asset files are complete (first version). The AI prompts are still to be tested on real decks. Web and print rules are a later phase.
 
 ## What this is
 
@@ -55,15 +55,24 @@ The brand book in Google Slides shows what the brand looks like. These files des
 | [imagery.md](01-foundations/imagery.md) | Brand graphics, photography and icons | Complete (first version) |
 | [layout-rules.md](02-presentations/layout-rules.md) | Spacing, text limits and layout rules for slides | Complete (first version) |
 | [slide-types.md](02-presentations/slide-types.md) | The slides in the template and when to use each | Complete (first version) |
-| [ai-prompts.md](02-presentations/ai-prompts.md) | Ready-made prompts for building slides with AI | Not started |
+| [ai-prompts.md](02-presentations/ai-prompts.md) | Ready-made prompts for building slides with AI | Complete (first version) |
 | [web-components.md](03-digital-web/web-components.md) | Website rules | Later phase |
 | [print-specs.md](04-print/print-specs.md) | Print rules | Later phase |
 | [assets/README.md](assets/README.md) | Logo, brush stroke, icon and photo files | Complete (first version) |
 
 ## How to use this with AI
 
-_To be written once the presentation files are populated. This will be a short step-by-step guide for the team._
+AI plans the deck and writes the words; a person builds it from the slides template. In short:
+
+1. Start a new chat, attach [slide-types.md](02-presentations/slide-types.md) and [layout-rules.md](02-presentations/layout-rules.md), and send the starter prompt.
+2. Give it the brief and ask for an outline, with a slide type for each slide.
+3. Ask it to write the text for each slide, within the text limits.
+4. Make a copy of the slides template and paste the text in. Don't start from an old deck.
+5. Download the deck as a PDF and ask the AI to check it against the rules.
+6. Report anything the AI got wrong, so it can be added to Lessons learned.
+
+The prompts for each step are in [ai-prompts.md](02-presentations/ai-prompts.md).
 
 ## Keeping it up to date
 
-_To be agreed: who can make changes, and how to request a new rule or slide type._
+To be agreed: who can make changes, and how to request a new rule or slide type.

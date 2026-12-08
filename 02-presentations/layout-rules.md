@@ -78,7 +78,7 @@ The shadow should be barely noticeable. If you can see it clearly at normal view
 
 Every content slide has the same title area in the top-left corner, starting at the 30 pt margin.
 
-**Eyebrow (optional):** a short label above the title, such as _Case study_, _The roadmap_ or _Top-line estimates_.
+**Eyebrow (optional):** a short label above the title, such as "Case study", "The roadmap" or "Top-line estimates".
 
 - Proxima Nova Bold, 12 pt, Dark grey (#2D2D2C).
 - Top of the text at about 27 pt from the top of the slide.
@@ -86,7 +86,7 @@ Every content slide has the same title area in the top-left corner, starting at 
 Use an eyebrow when:
 
 - **the title is getting too wordy.** Move the framing words into the eyebrow so the title stays short.
-- **content continues across slides.** Repeat the same eyebrow on each slide in the run, so they read as one section (for example, two slides of _Founders & Managing Partners_).
+- **content continues across slides.** Repeat the same eyebrow on each slide in the run, so they read as one section (for example, two slides of "Founders & Managing Partners").
 - **the content needs more vertical space.** An eyebrow plus a one-line title takes less height than a title that wraps onto two lines.
 
 Otherwise, leave it out.
