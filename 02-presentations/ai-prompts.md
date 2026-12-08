@@ -2,13 +2,26 @@
 
 Ready-made prompts for planning and writing on-brand decks with AI tools.
 
-> **Status: complete (first version), not yet tested.** The prompts work in any chat-based AI tool (Claude, ChatGPT, Gemini). They'll be tested on real decks, and anything the AI gets wrong goes into [Lessons learned](#lessons-learned).
+> **Status: complete (first version), not yet tested.** WITHIN uses Claude, so the main workflow below is set up for Claude. The rules and prompts are plain Markdown and work in any chat-based AI tool; see [Using other AI tools](#using-other-ai-tools). They'll be tested on real decks, and anything the AI gets wrong goes into [Lessons learned](#lessons-learned).
 
 ## How to use these prompts
 
 **The AI plans and writes. A person builds the deck from the slides template.** AI tools can't yet build reliably inside a Google Slides template, and slides they generate themselves (a .pptx file, or a tool like Gamma) skip the template's layouts. That's where decks drift off brand. So use AI for the thinking and the words, then build in Slides.
 
-1. **Start a new chat and give it the rules.** Attach (or paste) [slide-types.md](slide-types.md) and [layout-rules.md](layout-rules.md), then send the [starter prompt](#starter-prompt).
+### Set up the Claude project (once)
+
+The brand owner does this once. After that, nobody needs to find, download or attach files.
+
+1. In Claude, create a project called "WITHIN decks".
+2. In the project's files, add files from GitHub: connect GitHub if asked, choose the Within-Design-System repository, and select [slide-types.md](slide-types.md), [layout-rules.md](layout-rules.md), [typography.md](../01-foundations/typography.md), [colours.md](../01-foundations/colours.md) and [imagery.md](../01-foundations/imagery.md).
+3. Paste the [starter prompt](#starter-prompt) into the project's instructions, without its last line ("Reply Ready...").
+4. Share the project with the team.
+
+**When the rules change on GitHub,** open the project and sync its GitHub files so Claude has the latest version.
+
+### Make a deck in Claude
+
+1. **Open the WITHIN decks project and start a new chat.** The rules and starter prompt are already loaded.
 2. **Plan the deck.** Give it the brief and ask for an outline with a slide type for each slide ([Plan a deck](#plan-a-deck)).
 3. **Write the text.** Ask it to write each slide to the text limits ([Write the slide text](#write-the-slide-text)).
 4. **Build.** Make a copy of the [slides template](https://docs.google.com/presentation/d/12cLMgwcRBp7VKIyOsD7nw_SfdtX-6VomW4JtgKs-3xc/edit), keep the slides you need in the order of the outline, delete the rest and paste in the text. Don't start from an old deck.
@@ -21,18 +34,22 @@ Ready-made prompts for planning and writing on-brand decks with AI tools.
 - Replace anything in `[square brackets]` with your own details. Delete any line you don't need.
 - Prompts work best one at a time, in the same chat, in the order below.
 
+### Using other AI tools
+
+The same files and prompts work in ChatGPT, Gemini, Copilot or any other chat-based AI tool. The only difference is step 1: instead of opening the Claude project, start a new chat, attach [slide-types.md](slide-types.md) and [layout-rules.md](layout-rules.md), and send the [starter prompt](#starter-prompt). Then carry on from step 2.
+
 **Getting the files:** on GitHub, open the file and use the **Download raw file** button (top right of the file), then attach it to the chat. Or click **Raw**, select all, and paste it in.
 
-**Using a project (optional):** if your AI tool has projects (Claude Projects, ChatGPT Projects, Gemini Gems), set one up once so you can skip step 1. Add slide-types.md, layout-rules.md, typography.md, colours.md and imagery.md as the project's files, and paste the starter prompt into its instructions. Re-upload the files whenever they change on GitHub.
+**Projects in other tools (optional):** ChatGPT Projects and Gemini Gems work like the Claude project. Add the same five files, paste the starter prompt into the instructions, and re-upload the files whenever they change on GitHub.
 
 ## Starter prompt
 
-Send this first, with slide-types.md and layout-rules.md attached. It sets the rules for the rest of the chat.
+In the Claude project, this is already in the instructions. In other tools, send it first, with slide-types.md and layout-rules.md attached. It sets the rules for the rest of the chat.
 
 ```
 You're helping me plan and write a presentation for WITHIN, a leadership development consultancy. I'll build the slides myself in WITHIN's Google Slides template, so your job is the structure and the words, not the design.
 
-I've attached two files. Read both before answering:
+You have two files, attached to this chat or in this project's files. Read both before answering:
 - slide-types.md: the slide types in the template, what each is for and the text limits for each
 - layout-rules.md: the brand rules for slides, including text sizes and things to avoid
 

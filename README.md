@@ -62,9 +62,9 @@ The brand book in Google Slides shows what the brand looks like. These files des
 
 ## How to use this with AI
 
-AI plans the deck and writes the words; a person builds it from the slides template. In short:
+AI plans the deck and writes the words; a person builds it from the slides template. WITHIN uses a shared Claude project that already holds the rules and the starter prompt. The same files work in other AI tools. In short:
 
-1. Start a new chat, attach [slide-types.md](02-presentations/slide-types.md) and [layout-rules.md](02-presentations/layout-rules.md), and send the starter prompt.
+1. Open the WITHIN decks Claude project and start a new chat. In other AI tools, attach [slide-types.md](02-presentations/slide-types.md) and [layout-rules.md](02-presentations/layout-rules.md) and send the starter prompt instead.
 2. Give it the brief and ask for an outline, with a slide type for each slide.
 3. Ask it to write the text for each slide, within the text limits.
 4. Make a copy of the slides template and paste the text in. Don't start from an old deck.
