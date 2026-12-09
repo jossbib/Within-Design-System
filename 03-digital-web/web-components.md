@@ -16,7 +16,7 @@ Screens need a few more greys than slides do, for lines and quiet text in contro
 |---|---|---|---|
 | Mid grey | `#DFDCD1` | The brand colour, as now: thin dividers and quiet backgrounds such as switch tracks. | 1.2 on Off white |
 | Mid grey 300 | `#B1AEA3` | Lines, dividers, outlines and dots. Not for text. | 2.0 on Off white · 6.2 on Dark grey |
-| Mid grey 500 | `#6B685D` | Quiet text: tab numbers, hints and placeholders. | 4.9 on Off white · 5.6 on White |
+| Mid grey 500 | `#6B685D` | Quiet text: hints and placeholders. | 4.9 on Off white · 5.6 on White |
 
 **Rules:**
 
