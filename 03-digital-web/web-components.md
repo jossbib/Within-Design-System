@@ -22,6 +22,7 @@ Screens need a few more greys than slides do, for lines and quiet text in contro
 
 - **Dark grey is for secondary text,** as in colours.md. There's no darker step of Mid grey; use Dark grey.
 - **Mid grey 300 is never text.** It's too faint to read (2.0 on Off white). It's also too faint to be the only edge of a control people need to find, such as a text field. Give those Dark grey or Black.
+- **Tab numbers are Magenta,** not a grey. Magenta is 3.2 on Off white, so keep the numbers in Proxima Nova Bold and always next to the tab label.
 - **Swap them on dark backgrounds.** On Dark grey or Black, use 500 for lines and 300 for quiet text.
 
 | Role | On light backgrounds | On dark backgrounds |
