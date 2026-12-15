@@ -74,7 +74,7 @@ When you add a text box, do one of these:
 
 **Cards** are white (#FFFFFF) rounded rectangles on the Off white background. Use them to hold one self-contained item: a person, a quote or a timeline icon.
 
-- **Corner radius:** 8 px on every card, whatever its size.
+- **Corner radius:** about 8 pt on every card, whatever its size. Small and large cards have the same corners (see below).
 - **No outline.** The card is separated from the background by its colour and shadow only.
 - **Padding:** about 9 pt between the card edge and its content.
 
@@ -89,6 +89,13 @@ When you add a text box, do one of these:
 | Blur radius | 4 px |
 
 The shadow should be barely noticeable. If you can see it clearly at normal viewing size, it's too strong.
+
+**Keeping corners the same size.** Google Slides doesn't let you type a corner radius. It sets the corner as a share of the card's shorter side, so:
+
+- **A new rounded rectangle has large corners,** about a sixth of its shorter side: around 25 pt on a typical card, three times too round.
+- **Making a card bigger makes its corners bigger.** Making it longer in its longer direction doesn't change them.
+
+So after adding or resizing a card, check its corners against a card from the template and drag the small yellow handle at the top left until they match. Copying a card of a similar size, then changing its width, is usually quicker than drawing a new one.
 
 ## Shapes
 
@@ -420,6 +427,7 @@ A quick check before a deck goes out. Most of these repeat rules above.
 - Stretching or squashing photos or the logo. A brush stroke may be stretched only to frame its content (see [Brush stroke](#brush-stroke)).
 - Shadows, borders or effects on photos, text or logos.
 - Ovals, circles or square-cornered boxes holding text. Use cards (see [Shapes](#shapes)).
+- Cards with large or uneven corners. Every card's corners are about 8 pt (see [Cards and drop shadows](#cards-and-drop-shadows)).
 - The logo on content slides, or smaller than 1.97 × 0.95 cm.
 - The brush stroke bleeding off more than one edge (except the corner label).
 

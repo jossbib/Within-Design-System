@@ -108,7 +108,7 @@ Then wait for me to say go ahead.
 When I say go, work through each slide in this order:
 1. Text: only Proxima Nova Bold and Gelasio, at the sizes and colours in layout-rules.md. Put the eyebrow and title in the title area positions, the same on every slide, and never make a title smaller to fit.
 2. Colour: Off white backgrounds; White only for cards. Give every content slide a Magenta accent, using the table in layout-rules.md (Magenta accent), including text-heavy slides near the end of the deck.
-3. Shapes: replace shapes using the table in layout-rules.md (Shapes). Ovals and other boxes holding text become cards; decoration goes. Keep and restyle diagrams, and flag any shape you're not sure about.
+3. Shapes: replace shapes using the table in layout-rules.md (Shapes). Ovals and other boxes holding text become cards; decoration goes. Keep and restyle diagrams, and flag any shape you're not sure about. Card corners must be about 8 pt: where possible, copy an existing card with the right corners and change only its width. If you can't set the corners, list every card you made or resized so I can fix them.
 4. Layout: keep everything inside the 30 pt margins and above 376 pt. Line up text, cards and photos to the column grid, using the spacing steps. Line text up by its visible edge, as in layout-rules.md (Lining up text): new text boxes come with padding, so copy an existing text box instead, or move the box to make up for it.
 5. Images: line photos up to the grid and crop them to fill their frame; never stretch them. On the cover, use the closest cover slide type.
 6. Footer: the copyright line on every slide, and the page number on every slide except the cover and closing slide. Remove any other footer.
@@ -281,6 +281,7 @@ List every problem you find, slide by slide, with the rule it breaks. Look espec
 - Magenta used on more than about a fifth of the text on a slide
 - content slides with no Magenta accent at all
 - ovals, circles or square-cornered boxes holding text, which should be cards
+- cards whose corners look larger than others in the deck
 - more than one divider or brush stroke on a slide
 - the logo on content slides
 - text that sits in from the left margin, or eyebrows and titles that move from slide to slide
