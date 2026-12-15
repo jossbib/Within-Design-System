@@ -358,4 +358,12 @@ A running list of fixes, added whenever an AI tool gets something wrong. When a 
 
 | Date | Tool | What went wrong | Fix |
 |---|---|---|---|
-| None yet | | | |
+| Dec 2026, round 1 | Claude with Google Slides | Rebuilding an old deck (from a PDF) into a copy of the template used only about five slide types and fell back to plain text slides | Restyle a copy of the old deck instead: [Restyling a deck](#restyling-a-deck). Missing workshop slide types to be added to the template later |
+| Dec 2026, round 1 | Claude with Google Slides | Eyebrows and text sat 7–9 pt in from the margin, out of line with photos and cards | New text boxes come with padding. [Lining up text](layout-rules.md#lining-up-text) in layout-rules.md |
+| Dec 2026, round 1 | Claude with Google Slides | Titles sat at three different heights and some were shrunk to 22–26 pt to fit | The title area is fixed on every slide, and titles are never made smaller: [Title area](layout-rules.md#title-area) |
+| Dec 2026, round 1 | Claude with Google Slides | Magenta faded out as the deck went on: no Magenta at all on the last 14 slides of one test | Every content slide has a Magenta accent, chosen from a table: [Magenta accent](layout-rules.md#magenta-accent) |
+| Dec 2026, round 1 | Claude with Google Slides | Ovals, square boxes and decorative bars from the old deck were kept | Swap list for shapes, and a rule for diagrams: [Shapes](layout-rules.md#shapes) |
+| Dec 2026, round 1 | Claude with Google Slides | New cards had corners of about 26 pt instead of 8 pt | Slides scales corners with card size. [Cards and drop shadows](layout-rules.md#cards-and-drop-shadows) |
+| Dec 2026, round 1 | Claude with Google Slides | Photos stayed where the old deck had them, not filling their space, some with White borders | Fit each photo into a template layout and fill the frame: [Fitting photos into a restyled deck](layout-rules.md#fitting-photos-into-a-restyled-deck) |
+| Dec 2026, round 1 | Claude with Google Slides | Couldn't upload images, recolour the cover to black and white, or (probably) crop | Claude leaves labelled grey boxes and a to-do list; a person recolours and crops ([Restyling a deck](#restyling-a-deck)) |
+| Dec 2026, round 1 | Claude | No rules for German decks | [Decks in German](layout-rules.md#decks-in-german) in layout-rules.md |
