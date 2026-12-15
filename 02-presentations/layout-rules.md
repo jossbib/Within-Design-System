@@ -54,6 +54,22 @@ Use four steps of spacing. **The more closely two things are related, the smalle
 
 **Pin every element to another.** Each element should share an edge, a top or a baseline with at least one other element, so nothing floats. Text that sits beside other text lines up on its baseline: an intro line beside the title, a value beside its label.
 
+## Lining up text
+
+**Line text up by its visible edge, not by its text box.** The first letter of the eyebrow, title, body text and captions sits on the 30 pt margin, in line with the edges of photos and cards. Check this on the slide itself, not in the position boxes.
+
+**Text box padding is 0 in the template,** so a text box placed at 30 pt shows its text at 30 pt. New text boxes in Google Slides are different: they come with 7.2 pt (0.1 in) of padding on the left and right and 3.6 pt (0.05 in) at the top and bottom. That pushes the text about 7 pt in from the margin, out of line with everything else.
+
+When you add a text box, do one of these:
+
+- **Copy an existing text box** from the template or the same slide, so it keeps 0 padding. This is the simplest way.
+- **Set its padding to 0:** select the box, then Format options → Text fitting → Padding.
+- **If the padding can't be changed** (some AI tools can't), move the box 7.2 pt left and 3.6 pt up so the text lands in the right place, then check the slide.
+
+**Text sits at the top of its box.** Set the box's vertical alignment to top, so the text doesn't move when the box gets taller or shorter.
+
+**Restyling an old deck:** old text boxes often have the default padding, or centred text. Check every text box against the margin, not only new ones.
+
 ## Cards and drop shadows
 
 **Cards** are white (#FFFFFF) rounded rectangles on the Off white background. Use them to hold one self-contained item: a person, a quote or a timeline icon.
@@ -78,10 +94,19 @@ The shadow should be barely noticeable. If you can see it clearly at normal view
 
 Every content slide has the same title area in the top-left corner, starting at the 30 pt margin.
 
+**Same place on every slide.** The eyebrow and title never move down or get centred to fill a quiet slide, and the title is never set smaller to fit. If a title is too long, shorten it or move the framing words into an eyebrow.
+
+**Positions** are for text boxes with 0 padding (see [Lining up text](#lining-up-text)):
+
+| | Top of the text box | Top of the capitals |
+|---|---|---|
+| Eyebrow | 26 pt | about 29 pt |
+| Title with an eyebrow | about 52 pt | about 55 pt |
+| Title without an eyebrow | 26 pt | about 29 pt |
+
 **Eyebrow (optional):** a short label above the title, such as "Case study", "The roadmap" or "Top-line estimates".
 
 - Proxima Nova Bold, 12 pt, Dark grey (#2D2D2C).
-- Top of the text at about 27 pt from the top of the slide.
 
 Use an eyebrow when:
 
@@ -94,11 +119,11 @@ Otherwise, leave it out.
 **Title:**
 
 - Proxima Nova Bold, 28 pt, Black (#1B1212).
-- Top of the text at about 52 pt with an eyebrow, or about 26 pt without one (the title moves up into the eyebrow's place).
+- Without an eyebrow, the title moves up into the eyebrow's place (see the table above).
 - Sentence case, no full stop.
 - One line on standard slides. In the title-plus-picture layout it can wrap onto up to four lines in columns 1–4.
 
-**Confidential label (optional, covers only):** "Confidential" in the eyebrow position, top left: Proxima Nova Bold 12 pt, top of the text at about 27 pt. White on dark photos and Magenta, Black on light photos. Use it when the deck contains pricing or client information.
+**Confidential label (optional, covers only):** "Confidential" in the eyebrow position, top left: Proxima Nova Bold 12 pt. White on dark photos and Magenta, Black on light photos. Use it when the deck contains pricing or client information.
 
 **Intro line (optional):** a sentence or two that frames the slide can sit to the right of the title, starting at column 4 (199 pt). Set it in Gelasio 10 pt, with its first line on the title's baseline.
 
@@ -363,4 +388,6 @@ A quick check before a deck goes out. Most of these repeat rules above.
 **Layout**
 
 - Content outside the 30 pt margins or below 376 pt. Full-bleed photos and the brush stroke are the exceptions.
+- Text that sits in from the margin because of text box padding (see [Lining up text](#lining-up-text)).
+- Titles that change position or size from slide to slide.
 - Leftover objects sitting off the edge of the canvas.
