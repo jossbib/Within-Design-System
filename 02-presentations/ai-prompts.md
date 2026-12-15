@@ -1,12 +1,15 @@
 # AI prompts
 
-Ready-made prompts for planning and writing on-brand decks with AI tools.
+Ready-made prompts for restyling, planning and writing on-brand decks with AI tools.
 
-> **Status: complete (first version), not yet tested.** WITHIN uses Claude, so the main workflow below is set up for Claude. The rules and prompts are plain Markdown and work in any chat-based AI tool; see [Using other AI tools](#using-other-ai-tools). They'll be tested on real decks, and anything the AI gets wrong goes into [Lessons learned](#lessons-learned).
+> **Status: complete (first version), testing in progress.** WITHIN uses Claude, so the main workflow below is set up for Claude. The rules and prompts are plain Markdown and work in any chat-based AI tool; see [Using other AI tools](#using-other-ai-tools). Testing round 1 (December 2026) showed that restyling a copy of an existing deck works better than rebuilding it, so restyling now has its own workflow. Anything the AI gets wrong goes into [Lessons learned](#lessons-learned).
 
 ## How to use these prompts
 
-**The AI plans and writes. A person builds the deck from the slides template.** AI tools can't yet build reliably inside a Google Slides template, and slides they generate themselves (a .pptx file, or a tool like Gamma) skip the template's layouts. That's where decks drift off brand. So use AI for the thinking and the words, then build in Slides.
+AI can help with two jobs:
+
+- **Restyle an existing deck.** With Google Drive connected, Claude can edit a copy of a deck in Google Slides and bring fonts, colours, shapes, spacing and photo placement in line with the rules. Use this for old decks and for newer decks that have drifted from the template. See [Restyling a deck](#restyling-a-deck).
+- **Plan and write a new deck.** The AI plans the deck and writes the words; a person builds it from the slides template. Slides an AI tool designs from scratch (a .pptx file, or a tool like Gamma) skip the template's layouts, and that's where decks drift off brand. See [Make a deck in Claude](#make-a-deck-in-claude).
 
 ### Set up the Claude project (once)
 
@@ -18,6 +21,8 @@ The brand owner does this once. After that, nobody needs to find, download or at
 4. Share the project with the team.
 
 **When the rules change on GitHub,** open the project and sync its GitHub files so Claude has the latest version.
+
+**To restyle decks,** each person also connects Google Drive to their own Claude account once, in Claude's settings under Connectors. Without it, Claude can't open or edit a deck.
 
 ### Make a deck in Claude
 
@@ -47,7 +52,7 @@ The same files and prompts work in ChatGPT, Gemini, Copilot or any other chat-ba
 In the Claude project, this is already in the instructions. In other tools, send it first, with slide-types.md and layout-rules.md attached. It sets the rules for the rest of the chat.
 
 ```
-You're helping me plan and write a presentation for WITHIN, a leadership development consultancy. I'll build the slides myself in WITHIN's Google Slides template, so your job is the structure and the words, not the design.
+You're helping me with presentations for WITHIN, a leadership development consultancy. Usually your job is the structure and the words, and I build the slides myself in WITHIN's Google Slides template. When I ask you to restyle a deck, you edit a copy of it in Google Slides, following the rules below.
 
 You have two files, attached to this chat or in this project's files. Read both before answering:
 - slide-types.md: the slide types in the template, what each is for and the text limits for each
@@ -64,8 +69,60 @@ Follow these rules throughout:
 8. Don't write the footer, page numbers or copyright line; the template has them.
 9. Don't make up facts, figures, client names, quotes, results or prices. If you need something I haven't given you, write [TO CONFIRM: what's needed] and carry on.
 10. Never generate images of people, cover images or brush strokes. For photos, tell me what kind of photo is needed and I'll choose one from WITHIN's own library.
+11. Only edit a Google Slides deck when I've said it's a copy. Never edit the slides template.
 
 Reply "Ready" and a one-line summary of the slide types you can use. Then wait for my brief.
+```
+
+## Restyling a deck
+
+Use this to bring an existing deck in line with the brand: an old deck made before the template, or a newer one that has drifted. Claude edits a copy of the deck in Google Slides and keeps the content, so the deck still says what it said, in the brand's fonts, colours and layout.
+
+**What it does well:** fonts, text sizes and colours, backgrounds, swapping off-brand shapes, and lining up text and photos to the margins and grid.
+
+**What a person still does:** Claude can't upload or recolour images, so new photos, headshots and Magenta duotone covers are left for you. It lists them at the end, with what each one needs.
+
+**You'll need:** Google Drive connected to Claude (see [Set up the Claude project](#set-up-the-claude-project-once)). Other AI tools can't edit Google Slides yet; in those, use [Move content from an old deck](#move-content-from-an-old-deck) instead.
+
+### Steps
+
+1. **Make a copy of the deck** in Google Slides (File → Make a copy) and add "restyled" to its name. Never restyle the original.
+2. **Send the prompt.** In the WITHIN decks project, start a new chat and send [Restyle a deck](#restyle-a-deck) with the link to the copy.
+3. **Check its plan.** It lists each slide, the closest slide type and what it will change. Correct anything, then tell it to go ahead.
+4. **Let it work.** If it stops part-way, reply "Carry on from slide [number]".
+5. **Do the to-do list it gives you:** photos to add or recolour, and anything it couldn't fix.
+6. **Check.** Look through the deck yourself, then run [Check a finished deck](#check-a-finished-deck).
+
+### Restyle a deck
+
+```
+Restyle this Google Slides deck to WITHIN's brand: [link to the copy]
+
+It's a copy, so edit it directly. Use the slides template as your reference for how slides should look: https://docs.google.com/presentation/d/12cLMgwcRBp7VKIyOsD7nw_SfdtX-6VomW4JtgKs-3xc/edit (read it, never edit it).
+
+First, read every slide in my deck and look at each one as an image. Then reply with a plan, slide by slide:
+- the closest slide type in slide-types.md and its template slide number, or "no match"
+- what you'll change, in a few words
+Then wait for me to say go ahead.
+
+When I say go, work through each slide in this order:
+1. Text: only Proxima Nova Bold and Gelasio, at the sizes and colours in layout-rules.md. Put the eyebrow and title in the title area positions.
+2. Colour: Off white backgrounds; White only for cards. Use the Magenta accent as layout-rules.md describes on every slide, including text-heavy ones.
+3. Shapes: cards are White rounded rectangles with the card shadow. Turn other boxes into cards, and remove shapes that are only decoration, such as ovals and circles.
+4. Layout: keep everything inside the 30 pt margins and above 376 pt. Line up text, cards and photos to the column grid, using the spacing steps. Line text up by its visible edge, not the edge of its text box.
+5. Images: line photos up to the grid and crop them to fill their frame; never stretch them. On the cover, use the closest cover slide type.
+6. Footer: the copyright line on every slide, and the page number on every slide except the cover and closing slide. Remove any other footer.
+
+While you work:
+- Where a slide matches a template slide type, copy that template slide's positions and sizes.
+- Don't change the wording, facts, figures or slide order, and don't add or delete slides without asking.
+- If text doesn't fit, tell me. Never shrink text or spacing to make it fit.
+- After each slide, look at it as an image again. Fix anything that overflows or overlaps, then look again.
+
+When you've finished, give me:
+- what you changed, one line per slide
+- a to-do list for me: photos to upload or recolour (with what each needs), anything you couldn't do, and anything that needs a decision
+- any US spelling in WITHIN's own words, for me to check (not client quotes)
 ```
 
 ## Building a deck
@@ -143,7 +200,7 @@ Cut it to fit the text limits for that slide type in slide-types.md. Keep the me
 
 ### Move content from an old deck
 
-Old decks are useful for content, not for layout. Use this to rewrite old slides into the current slide types.
+To keep an old deck and bring it on brand, use [Restyling a deck](#restyling-a-deck) instead. Use this one when you want old content in a new deck built from the template, such as parts of an old proposal in a new one. It rewrites old slides into the current slide types.
 
 ```
 Here's the text from slides in an old deck:
@@ -234,7 +291,9 @@ Don't list things that are fine. If you're not sure whether something breaks a r
 
 These are already in the starter prompt. If an AI tool does any of them, correct it in the chat and report it for [Lessons learned](#lessons-learned).
 
-- **Design or generate the slides itself,** as a .pptx, an image or in another tool. Decks are built from the slides template.
+- **Design slides from scratch,** as a .pptx, an image or in another tool. New decks are built from the slides template; existing decks are restyled in a copy.
+- **Edit the original deck or the slides template.** Restyling is always done on a copy.
+- **Change the wording, facts or slide order while restyling,** or add or delete slides without asking.
 - **Invent a slide type** or rename one. Only the types in [slide-types.md](slide-types.md).
 - **Make up content:** facts, figures, prices, results, client names, logos or quotes. Gaps are marked [TO CONFIRM].
 - **Change a client's words,** including their spelling, in quotes or phrases they use.

@@ -62,7 +62,11 @@ The brand book in Google Slides shows what the brand looks like. These files des
 
 ## How to use this with AI
 
-AI plans the deck and writes the words; a person builds it from the slides template. WITHIN uses a shared Claude project that already holds the rules and the starter prompt. The same files work in other AI tools. In short:
+WITHIN uses a shared Claude project that already holds the rules and the starter prompt. AI helps with two jobs.
+
+**Restyle an existing deck.** With Google Drive connected, Claude edits a copy of an old or off-brand deck in Google Slides and brings it in line with the rules. It keeps the content and lists anything it couldn't do, such as uploading photos. Make a copy of the deck first, then send the restyle prompt with its link.
+
+**Plan and write a new deck.** AI plans the deck and writes the words; a person builds it from the slides template. The same files work in other AI tools. In short:
 
 1. Open the WITHIN decks Claude project and start a new chat. In other AI tools, attach [slide-types.md](02-presentations/slide-types.md) and [layout-rules.md](02-presentations/layout-rules.md) and send the starter prompt instead.
 2. Give it the brief and ask for an outline, with a slide type for each slide.
