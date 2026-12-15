@@ -80,7 +80,11 @@ Use this to bring an existing deck in line with the brand: an old deck made befo
 
 **What it does well:** fonts, text sizes and colours, backgrounds, swapping off-brand shapes, and lining up text and photos to the margins and grid.
 
-**What a person still does:** Claude can't upload or recolour images, so new photos, headshots and Magenta duotone covers are left for you. It lists them at the end, with what each one needs.
+**What a person still does:** Claude can't upload or recolour images, and may not be able to crop them. It lists them at the end, with what each one needs, and leaves a labelled grey box wherever a photo is missing. Typical jobs:
+
+- **Recolour** the cover photo to black and white: select it, then Format options → Recolour.
+- **Swap in** Magenta duotone covers, headshots and new photos from WITHIN's Drive. To replace a photo, select it, then Replace image. To fill a grey box, insert the photo, crop it to the box's size and position, then delete the box.
+- **Crop** any photo it couldn't: double-click the photo and drag the crop handles until it fills its space.
 
 **You'll need:** Google Drive connected to Claude (see [Set up the Claude project](#set-up-the-claude-project-once)). Other AI tools can't edit Google Slides yet; in those, use [Move content from an old deck](#move-content-from-an-old-deck) instead.
 
@@ -110,7 +114,11 @@ When I say go, work through each slide in this order:
 2. Colour: Off white backgrounds; White only for cards. Give every content slide a Magenta accent, using the table in layout-rules.md (Magenta accent), including text-heavy slides near the end of the deck.
 3. Shapes: replace shapes using the table in layout-rules.md (Shapes). Ovals and other boxes holding text become cards; decoration goes. Keep and restyle diagrams, and flag any shape you're not sure about. Card corners must be about 8 pt: where possible, copy an existing card with the right corners and change only its width. If you can't set the corners, list every card you made or resized so I can fix them.
 4. Layout: keep everything inside the 30 pt margins and above 376 pt. Line up text, cards and photos to the column grid, using the spacing steps. Line text up by its visible edge, as in layout-rules.md (Lining up text): new text boxes come with padding, so copy an existing text box instead, or move the box to make up for it.
-5. Images: line photos up to the grid and crop them to fill their frame; never stretch them. On the cover, use the closest cover slide type.
+5. Images: move each photo into one of the layouts in layout-rules.md (Fitting photos into a restyled deck), filling its frame without stretching. On the cover, use the closest cover slide type.
+   - To crop, try this: put a rectangle at the exact size and position of the frame with a unique label in it, replace it with the photo using centre crop (replaceAllShapesWithImage with CENTER_CROP and the photo's contentUrl), then delete the old photo.
+   - If that doesn't work, scale the photo without stretching so it fits the frame's width, line it up with the frame's top and left edges, and list it for me to crop.
+   - You can't recolour photos. List any that need to be black and white or Magenta duotone, such as the cover.
+   - If a photo needs adding or replacing and you can't do it, leave a Mid grey rectangle the size of the frame, labelled with the photo needed (for example "Photo: workshop, full colour"), and list it.
 6. Footer: the copyright line on every slide, and the page number on every slide except the cover and closing slide. Remove any other footer.
 
 While you work:
@@ -282,6 +290,7 @@ List every problem you find, slide by slide, with the rule it breaks. Look espec
 - content slides with no Magenta accent at all
 - ovals, circles or square-cornered boxes holding text, which should be cards
 - cards whose corners look larger than others in the deck
+- photos that don't fill their space, have a border, or are in colour where they should be black and white
 - more than one divider or brush stroke on a slide
 - the logo on content slides
 - text that sits in from the left margin, or eyebrows and titles that move from slide to slide

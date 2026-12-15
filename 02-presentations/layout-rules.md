@@ -301,6 +301,25 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 
 **Screenshots of the work** (decks, documents, outputs) are the exception: give them the same 8 pt rounded corners as cards, so they read as objects placed on the slide.
 
+### Fitting photos into a restyled deck
+
+Old decks place photos wherever they fit. When restyling, move each photo into one of the layouts below, so photos sit in the same few places across every deck.
+
+| The slide has | Use |
+|---|---|
+| A cover or closing photo | Full bleed (see [Cover and closing photos](#cover-and-closing-photos)) |
+| A title and one photo, or a title and up to four | Title in columns 1–4, photos in columns 5–12 (see [Workshop and event photos](#workshop-and-event-photos)). This also suits photos of materials, such as a notebook or a poster |
+| Three images, each with text underneath | One per third (see [Case study images](#case-study-images)) |
+| People | Headshots (see [People photos](#people-photos-headshots)) |
+
+**Fill the frame.** Each photo fills its whole space, edge to edge. Crop it to fit; never leave bands of background around it, and never stretch it.
+
+- **Crop with care.** Keep faces, hands and the thing the photo is about inside the frame. Don't crop through a face.
+- **Remove borders,** including White borders that are part of the photo file. Crop them off.
+- **Low-resolution photos:** if filling the space would make a photo blurry, use a smaller layout, such as one cell of the 2 × 2 grid, and flag it so someone can find a better copy.
+
+**Colour:** cover and closing photos and headshots are black and white; workshop and event photos are full colour (see [imagery.md](../01-foundations/imagery.md)). If a photo is the wrong one, change it in Google Slides: select it, then Format options → Recolour.
+
 ### Cover and closing photos
 
 - Full bleed (see [Slide size and margins](#slide-size-and-margins)).
@@ -424,6 +443,7 @@ A quick check before a deck goes out. Most of these repeat rules above.
 
 **Images and graphics**
 
+- Photos that don't fill their space, with bands of background or a border around them.
 - Stretching or squashing photos or the logo. A brush stroke may be stretched only to frame its content (see [Brush stroke](#brush-stroke)).
 - Shadows, borders or effects on photos, text or logos.
 - Ovals, circles or square-cornered boxes holding text. Use cards (see [Shapes](#shapes)).
