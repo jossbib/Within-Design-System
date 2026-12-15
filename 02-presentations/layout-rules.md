@@ -209,6 +209,30 @@ Proxima Nova Bold is used for headings and labels. Gelasio is used for everythin
 
 **Emphasis:** set key terms in Gelasio Bold, in the same colour as the text around them. Bold a few words per paragraph at most, never whole sentences. Don't use Magenta or italics for emphasis in body text; italics are for quotes. See [typography.md → Rules](../01-foundations/typography.md#rules).
 
+### Decks in German
+
+WITHIN writes some decks in German. The design rules stay the same; these writing rules change.
+
+- **One language per deck.** Write a German deck in German throughout. English names WITHIN uses as they are, such as module titles ("Knowing your impact") and award names, stay in English.
+- **du or Sie:** follow how WITHIN speaks to that client; recent decks use du and ihr. Never mix the two in one deck. If it isn't clear, ask.
+- **Gender-neutral wording:** a neutral word where there is one (Teilnehmende, Mitarbeitende), otherwise the colon form (Kolleg:innen, jede:r).
+- **Capitals:** titles are in sentence case, with nouns capitalised as German requires ("Was wir von euch gehört haben").
+- **Quotation marks:** „…“, not "…" or ‘…’.
+- **Numbers and money:** a full stop for thousands, a comma for decimals and a space before € and %: 3.900 €, 2,5 Tage, 70 %. Abbreviations have a space inside: z. B., u. a.
+- **Length:** German runs about a third longer than English. Treat the text limits in [slide-types.md](slide-types.md) as the space available: if a German slide overflows, cut or split it. Google Slides doesn't break long words, so rephrase if a compound word runs past its column.
+- **Fixed labels** from the template, as WITHIN's German decks already use them. The copyright line stays in English.
+
+| English | German |
+|---|---|
+| Photos | Fotos |
+| Designed and facilitated by WITHIN | Gestaltet und moderiert von WITHIN |
+| Case study | Fallstudie |
+| The challenge | Die Herausforderung |
+| What we did | Was wir gemacht haben |
+| How we sustained change | Wie die Veränderung hält |
+| The team you'd be working with | Euer Team bei WITHIN (with Sie: Ihr Team bei WITHIN) |
+| Investment | Investition |
+
 ### Line spacing
 
 Set these in Google Slides under Format → Line & paragraph spacing → Custom spacing.
@@ -430,7 +454,8 @@ A quick check before a deck goes out. Most of these repeat rules above.
 - Any font or weight other than **Proxima Nova Bold** and **Gelasio Regular / Italic / Bold**. Gelasio Bold is for emphasis only. No Extrabold, Semibold or Light.
 - Magenta or italics to emphasise words in body text. Use Gelasio Bold instead (see [Text on slides](#text-on-slides)). Italics are only for quotes.
 - Text smaller than 8 pt, other than the footer.
-- US spelling. Use UK English throughout ("behaviours", "organisation", "programme"). The exceptions are a client's own words, such as a quote or a phrase they coined, which keep their spelling.
+- US spelling. Use UK English throughout ("behaviours", "organisation", "programme"). The exceptions are a client's own words, such as a quote or a phrase they coined, which keep their spelling. German decks follow [Decks in German](#decks-in-german).
+- Mixing du and Sie, or English and German, in one deck.
 - Squeezing line spacing to fit more in. Change the layout or cut words instead.
 
 **Colour**

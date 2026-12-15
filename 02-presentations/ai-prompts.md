@@ -17,7 +17,7 @@ The brand owner does this once. After that, nobody needs to find, download or at
 
 1. In Claude, create a project called "WITHIN decks".
 2. In the project's files, add files from GitHub: connect GitHub if asked, choose the Within-Design-System repository, and select [slide-types.md](slide-types.md), [layout-rules.md](layout-rules.md), [typography.md](../01-foundations/typography.md), [colours.md](../01-foundations/colours.md) and [imagery.md](../01-foundations/imagery.md).
-3. Paste the [starter prompt](#starter-prompt) into the project's instructions, without its last line ("Reply Ready...").
+3. In the project's instructions, paste the [WITHIN context brief](#within-context-brief), then the [starter prompt](#starter-prompt) underneath it, without the starter prompt's last line ("Reply Ready...").
 4. Share the project with the team.
 
 **When the rules change on GitHub,** open the project and sync its GitHub files so Claude has the latest version.
@@ -41,15 +41,48 @@ The brand owner does this once. After that, nobody needs to find, download or at
 
 ### Using other AI tools
 
-The same files and prompts work in ChatGPT, Gemini, Copilot or any other chat-based AI tool. The only difference is step 1: instead of opening the Claude project, start a new chat, attach [slide-types.md](slide-types.md) and [layout-rules.md](layout-rules.md), and send the [starter prompt](#starter-prompt). Then carry on from step 2.
+The same files and prompts work in ChatGPT, Gemini, Copilot or any other chat-based AI tool. The only difference is step 1: instead of opening the Claude project, start a new chat, attach [slide-types.md](slide-types.md) and [layout-rules.md](layout-rules.md), and send the [WITHIN context brief](#within-context-brief) and the [starter prompt](#starter-prompt) together. Then carry on from step 2.
 
 **Getting the files:** on GitHub, open the file and use the **Download raw file** button (top right of the file), then attach it to the chat. Or click **Raw**, select all, and paste it in.
 
-**Projects in other tools (optional):** ChatGPT Projects and Gemini Gems work like the Claude project. Add the same five files, paste the starter prompt into the instructions, and re-upload the files whenever they change on GitHub.
+**Projects in other tools (optional):** ChatGPT Projects and Gemini Gems work like the Claude project. Add the same five files, paste the context brief and starter prompt into the instructions, and re-upload the files whenever they change on GitHub.
+
+## WITHIN context brief
+
+Who WITHIN is and how it sounds, written by WITHIN. It gives the AI the background for planning and writing. In the Claude project, it's already in the instructions, above the starter prompt.
+
+```
+About WITHIN
+
+WITHIN is a boutique leadership and organisational consultancy founded by three partners. We work with clients across the UK, US, Germany and Switzerland, at the intersection of leadership development, organisational transformation, culture change and capability building. We are a small, high-trust firm.
+
+What we do
+We work across these areas, often in combination:
+- Leadership development
+- Transformation programmes
+- Culture change
+
+Our approach
+Our methodology is a mix of proprietary thinking and selective use of established models, always adapted to the specific client and context. We don't apply fixed frameworks mechanically; we use them as lenses that serve the work, not as a product to be delivered. Our approach is relationship based.
+
+Our voice and tone
+WITHIN's communication style can be summed up as challenging but warm. This means:
+- We speak directly and honestly. We name what we see, including things that are uncomfortable.
+- We do this from a place of genuine care, for the person, the team and the organisation.
+- We are never harsh, superior or detached. Challenge always comes with humanity.
+- We avoid corporate jargon and inflated language. We use plain, precise words.
+- We are thoughtful and considered. We don't rush to conclusions or reach for easy answers.
+- We bring rigour and evidence to our work, but wear it lightly. We don't lecture.
+
+When writing on behalf of WITHIN:
+- Use clear, direct sentences. Avoid excessive hedging or qualification.
+- Favour concrete language over abstract ("leaders who listen", not "enhanced listening capabilities").
+- Match warmth with substance. Don't sacrifice rigour for accessibility, or the other way round.
+```
 
 ## Starter prompt
 
-In the Claude project, this is already in the instructions. In other tools, send it first, with slide-types.md and layout-rules.md attached. It sets the rules for the rest of the chat.
+In the Claude project, this is already in the instructions, below the context brief. In other tools, send it first, with slide-types.md and layout-rules.md attached. It sets the rules for the rest of the chat.
 
 ```
 You're helping me with presentations for WITHIN, a leadership development consultancy. Usually your job is the structure and the words, and I build the slides myself in WITHIN's Google Slides template. When I ask you to restyle a deck, you edit a copy of it in Google Slides, following the rules below.
@@ -62,7 +95,7 @@ Follow these rules throughout:
 1. Use only the slide types in slide-types.md, named exactly as they are there, with the template slide number. If no type fits, say so; don't invent one.
 2. Keep to each slide type's text limits. If content doesn't fit, split it over two slides or suggest a different type. Never suggest smaller text or tighter spacing.
 3. One idea per slide.
-4. UK English ("behaviours", "organisation", "programme"). The only exception is the client's own words, such as quotes or phrases they use, which keep their spelling.
+4. Write in the deck's language, and never translate unless I ask. In English, use UK English ("behaviours", "organisation", "programme"), except in the client's own words, such as quotes or phrases they use, which keep their spelling. In German, follow "Decks in German" in layout-rules.md, using du or Sie as I tell you; if I haven't said, ask.
 5. Sentence case for titles, headings and labels. No full stop at the end of a title or heading.
 6. Titles: short, one line on standard slides. If a title gets wordy, move the framing words into an eyebrow.
 7. Emphasis in body text is Gelasio Bold, a few words at most. Mark it with **double asterisks**. Never suggest Magenta or italics for emphasis.
@@ -130,7 +163,7 @@ While you work:
 When you've finished, give me:
 - what you changed, one line per slide
 - a to-do list for me: photos to upload or recolour (with what each needs), anything you couldn't do, and anything that needs a decision
-- any US spelling in WITHIN's own words, for me to check (not client quotes)
+- language to check: in English decks, US spelling in WITHIN's own words (not client quotes); in German decks, anything that breaks "Decks in German" in layout-rules.md, such as mixed du and Sie
 ```
 
 ## Building a deck
@@ -143,6 +176,7 @@ Use this once the AI has replied "Ready". The more of the brief you give it, the
 Here's the brief for a new deck.
 
 Client: [client name]
+Language: [English / German, with du or Sie]
 What the deck is for: [e.g. a proposal for a leadership programme / an introduction to WITHIN]
 Who will see it: [e.g. the HR director and the leadership team]
 Length: about [number] slides
@@ -283,7 +317,7 @@ Here's the finished deck as a PDF. Check it against slide-types.md and layout-ru
 
 List every problem you find, slide by slide, with the rule it breaks. Look especially for:
 - text over the limits for its slide type
-- US spelling outside client quotes
+- US spelling outside client quotes (English decks), or anything that breaks "Decks in German" in layout-rules.md, such as mixed du and Sie, the wrong quotation marks or number formats (German decks)
 - titles that aren't sentence case or end with a full stop
 - Magenta or italics used to emphasise body text
 - Magenta used on more than about a fifth of the text on a slide
@@ -312,6 +346,7 @@ These are already in the starter prompt. If an AI tool does any of them, correct
 - **Change a client's words,** including their spelling, in quotes or phrases they use.
 - **Fix overflow by shrinking text or spacing.** Cut words, split the slide or change the slide type.
 - **Use US spelling** in WITHIN's own words.
+- **Translate a deck, or switch between du and Sie,** unless asked.
 - **Use Magenta or italics for emphasis** in body text, or bold whole sentences.
 - **Generate photos of people, cover images or brush strokes,** or suggest stock photos of people.
 - **Suggest icons from any set other than Lucide.**
