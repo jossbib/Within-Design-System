@@ -90,6 +90,29 @@ When you add a text box, do one of these:
 
 The shadow should be barely noticeable. If you can see it clearly at normal viewing size, it's too strong.
 
+## Shapes
+
+**Cards are the only box.** Whenever text, a person or an item needs something around it, use a card (see [Cards and drop shadows](#cards-and-drop-shadows)). Old decks often use other shapes. Replace them:
+
+| Found | Replace with |
+|---|---|
+| Ovals, circles, hexagons, speech bubbles or other shapes holding text | A card with the same text |
+| Boxes with square corners, an outline, or a fill other than White | A card |
+| Bars or blocks that are only decoration, such as a Magenta bar beside a list | Nothing. Remove them; use space to group things |
+| Small circles or shapes behind numbers or as bullets | Magenta numbers or bullets in the text |
+| Arrows | The Magenta dashed arrow from [Charts and data](#charts-and-data), or nothing if the order is already clear |
+| Lines between sections | Space, or one divider if it sets off a total (see [Dividers](#dividers)) |
+| Borders or frames around photos | Nothing. Photos have no border |
+| Clip art, or icons drawn from shapes | A Lucide icon, or nothing |
+
+**Diagrams are the exception.** When the shape itself carries the meaning, such as a balance, a funnel, a cycle or overlapping circles, keep the diagram and restyle it:
+
+- **Flat fills only:** Black or Mid grey for the structure, Magenta for the one part that matters most, and Yellow only with Black text on it. No outlines, gradients, shadows or 3D.
+- **Magenta on one part, not the whole diagram.** A diagram filled with Magenta is decoration.
+- **Labels** in Proxima Nova Bold, descriptions in Gelasio, at the sizes in [Text on slides](#text-on-slides).
+
+If it's not clear whether a shape is a diagram or a box, keep it as it is and flag it for a person to decide.
+
 ## Title area
 
 Every content slide has the same title area in the top-left corner, starting at the 30 pt margin.
@@ -232,6 +255,19 @@ Typical uses:
 If more than about a fifth of the text on a slide is Magenta, it has stopped highlighting anything.
 
 **Bullets:** use Magenta bullets when nothing else on the slide is Magenta. If the slide already uses Magenta (names, numbers, key labels), use Black bullets so the accent isn't diluted.
+
+**Every content slide has a Magenta accent.** Template slides have one built in. On any other slide, and especially text-heavy ones, choose one kind of element from this list, the first that fits, and make it Magenta:
+
+| If the slide has | Make Magenta |
+|---|---|
+| Numbered steps, stages or an agenda | The numbers |
+| Cards with a name or label at the top | The names or labels |
+| A quote | The key line |
+| Key figures, such as "3.2x" or a price | The figures, or the labels next to them |
+| Two to four headings side by side, such as columns | The headings |
+| A plain bulleted list | The bullets |
+
+Only one kind per slide, so the accent still highlights. A slide with only a title and one short statement, or only a photo, can go without; don't add Magenta for the sake of it.
 
 ### Secondary colours
 
@@ -376,12 +412,14 @@ A quick check before a deck goes out. Most of these repeat rules above.
 - Plain White slide backgrounds. White is for cards and zones.
 - Any grey for text other than Dark grey.
 - Magenta as decoration, or on more than about a fifth of the text.
-- Yellow on slides.
+- Content slides with no Magenta accent at all (see [Magenta accent](#magenta-accent)).
+- Yellow anywhere except as a diagram fill with Black text on it.
 
 **Images and graphics**
 
 - Stretching or squashing photos or the logo. A brush stroke may be stretched only to frame its content (see [Brush stroke](#brush-stroke)).
 - Shadows, borders or effects on photos, text or logos.
+- Ovals, circles or square-cornered boxes holding text. Use cards (see [Shapes](#shapes)).
 - The logo on content slides, or smaller than 1.97 × 0.95 cm.
 - The brush stroke bleeding off more than one edge (except the corner label).
 
