@@ -299,7 +299,7 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 
 **All photos:** square corners, no drop shadow, border or effect. Crop to fit the space; never stretch or squash a photo.
 
-**Screenshots of the work** (decks, documents, outputs) are the exception: give them 8 px rounded corners, like cards, so they read as objects placed on the slide.
+**Screenshots of the work** (decks, documents, outputs) are the exception: give them the same 8 pt rounded corners as cards, so they read as objects placed on the slide.
 
 ### Cover and closing photos
 
@@ -333,7 +333,7 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 
 - One image per third (columns 1–4, 5–8, 9–12), about 208 pt wide.
 - Tops line up on the main content line (about 104 pt), with a subheading and text underneath. Leave at least the 15 pt gutter between the bottom of an image and its subheading, the same in every third.
-- Use the client's logo in the first third, on the brush stroke and centred within its paint, then visuals from the work, such as screenshots of outputs. Screenshots have 8 px rounded corners.
+- Use the client's logo in the first third, on the brush stroke and centred within its paint, then visuals from the work, such as screenshots of outputs. Screenshots have 8 pt rounded corners, like cards.
 
 ## Brush stroke
 
