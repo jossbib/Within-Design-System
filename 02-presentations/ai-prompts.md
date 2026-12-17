@@ -124,11 +124,12 @@ Use this to bring an existing deck in line with the brand: an old deck made befo
 ### Steps
 
 1. **Make a copy of the deck** in Google Slides (File → Make a copy) and add "restyled" to its name. Never restyle the original.
-2. **Send the prompt.** In the WITHIN decks project, start a new chat and send [Restyle a deck](#restyle-a-deck) with the link to the copy.
-3. **Check its plan.** It lists each slide, the closest slide type and what it will change. Correct anything, then tell it to go ahead.
-4. **Let it work.** If it stops part-way, reply "Carry on from slide [number]".
-5. **Do the to-do list it gives you:** photos to add or recolour, and anything it couldn't fix.
-6. **Check.** Look through the deck yourself, then run [Check a finished deck](#check-a-finished-deck).
+2. **Paste in the template slides.** Open the [slides template](https://docs.google.com/presentation/d/12cLMgwcRBp7VKIyOsD7nw_SfdtX-6VomW4JtgKs-3xc/edit), select all its slides in the left-hand panel and copy them. In your copy, click below the last slide and paste. If Google Slides asks, keep the original styles. Note which slide numbers they take up (for an 18-slide deck, 19–37). Claude uses them as a parts kit, copying text boxes, cards and positions from them, and deletes them when it's done.
+3. **Send the prompt.** In the WITHIN decks project, start a new chat and send [Restyle a deck](#restyle-a-deck) with the link to the copy and the slide numbers of the template slides.
+4. **Check its plan.** It lists each slide, the closest slide type and what it will change. Correct anything, then tell it to go ahead.
+5. **Let it work.** If it stops part-way, reply "Carry on from slide [number]".
+6. **Do the to-do list it gives you:** photos to add or recolour, and anything it couldn't fix. Make sure the template slides at the end have gone.
+7. **Check.** Look through the deck yourself, then run [Check a finished deck](#check-a-finished-deck).
 
 ### Restyle a deck
 
@@ -137,7 +138,15 @@ Restyle this Google Slides deck to WITHIN's brand: [link to the copy]
 
 It's a copy, so edit it directly. Use the slides template as your reference for how slides should look: https://docs.google.com/presentation/d/12cLMgwcRBp7VKIyOsD7nw_SfdtX-6VomW4JtgKs-3xc/edit (read it, never edit it).
 
-First, read every slide in my deck and look at each one as an image. Then reply with a plan, slide by slide:
+I've added the template slides at the end of the deck (slides [X–Y]). Use them as your parts kit:
+- Duplicate text boxes, cards, titles and eyebrows from them instead of creating new shapes, so padding and card corners stay correct.
+- Copy their positions for the title area, footer and photo frames.
+- When you resize a copied card, only make it longer or narrower in its longer direction; growing its shorter side makes the corners bigger.
+- For text-only slides, you can duplicate the matching template slide and move the text onto it.
+- Anything you copy across sits on an Off white background, and none of the template's own text is left on my slides.
+- Don't include these slides in the plan, and delete them all when you've finished. This is the one time you delete slides without asking.
+
+First, read every slide in my deck (slides 1 to [X − 1]) and look at each one as an image. Then reply with a plan, slide by slide:
 - the closest slide type in slide-types.md and its template slide number, or "no match"
 - what you'll change, in a few words
 - anything to suggest, for me to say yes or no to:
@@ -168,6 +177,7 @@ While you work:
 
 When you've finished, give me:
 - what you changed, one line per slide
+- confirmation that the template slides are deleted and the deck has the same number of slides as before, plus any splits I agreed
 - a to-do list for me: photos to upload or recolour (with what each needs), anything you couldn't do, and anything that needs a decision
 - language to check: in English decks, US spelling in WITHIN's own words (not client quotes); in German decks, anything that breaks "Decks in German" in layout-rules.md, such as mixed du and Sie
 ```
@@ -387,3 +397,4 @@ A running list of fixes, added whenever an AI tool gets something wrong. When a 
 | Dec 2026, round 2 | Claude with Google Slides | Cover brush stroke covered most of the photo; Black logo lost on a dark photo; "Updated document" label dropped | [Brush stroke](layout-rules.md#brush-stroke) use 1 and 4, and [Logo placement](layout-rules.md#logo-placement) |
 | Dec 2026, round 2 | Claude with Google Slides | Very small text on dense quote slides, and quotes mixed with case study images | The plan suggests splits for a yes or no: [Restyle a deck](#restyle-a-deck) |
 | Dec 2026, round 2 | Claude with Google Slides | Roadmap icons didn't match their stage, one icon had a heavier stroke, and a photo was circle-cropped | [Week-by-week plan](layout-rules.md#week-by-week-plan) |
+| Dec 2026, round 2 | Claude with Google Slides | Titles and eyebrows came out closer to the template when the template slides were pasted into the deck as a parts kit | Pasting in the template slides is now a step in [Restyling a deck](#restyling-a-deck), and part of the prompt |
