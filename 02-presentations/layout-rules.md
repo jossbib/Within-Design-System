@@ -34,6 +34,10 @@ The last column ends at 690 pt.
 
 **Cards can break the grid.** Cards are meant to feel like physical objects placed on the slide, so their widths don't need to match the columns. Keep their outer edges inside the margins, and leave 12 pt between cards. See [Cards and drop shadows](#cards-and-drop-shadows).
 
+**Fill the content area.** When a grid of cards holds only a few words each, make the cards bigger so they fill the space down towards the 376 pt line, and set the text at the larger body size that suits it (up to 14 pt, see [Text on slides](#text-on-slides)). Don't leave a small group of cards with a large empty area under it.
+
+**Vary the layout across a deck.** Avoid the same layout on three or more slides in a row, such as three bulleted lists. Where the content allows, set one of them another way: a short list of separate points can become cards in thirds, one point per card. Keep the wording the same.
+
 ## Spacing
 
 Use four steps of spacing. **The more closely two things are related, the smaller the gap between them.** Never leave a bigger gap inside a group than between groups.
@@ -97,6 +101,10 @@ The shadow should be barely noticeable. If you can see it clearly at normal view
 
 So after adding or resizing a card, check its corners against a card from the template and drag the small yellow handle at the top left until they match. Copying a card of a similar size, then changing its width, is usually quicker than drawing a new one.
 
+**Every White box is a card.** A White box on a slide always has the 8 pt corners and the card shadow. The White zone in a roadmap chart is the one exception (see [Charts and data](#charts-and-data)).
+
+**Images with a White background** (logos, award badges, icons or flags saved on White) go inside a card, so their White edges read as the card rather than as a patch on the Off white background or a photo.
+
 ## Shapes
 
 **Cards are the only box.** Whenever text, a person or an item needs something around it, use a card (see [Cards and drop shadows](#cards-and-drop-shadows)). Old decks often use other shapes. Replace them:
@@ -117,8 +125,11 @@ So after adding or resizing a card, check its corners against a card from the te
 - **Flat fills only:** Black or Mid grey for the structure, Magenta for the one part that matters most, and Yellow only with Black text on it. No outlines, gradients, shadows or 3D.
 - **Magenta on one part, not the whole diagram.** A diagram filled with Magenta is decoration.
 - **Labels** in Proxima Nova Bold, descriptions in Gelasio, at the sizes in [Text on slides](#text-on-slides).
+- **Background shapes that group steps,** such as chevrons or bands behind the phases of a process: keep them, as White shapes on the Off white background, behind the text. No shadow; they aren't cards. Don't drop them, because they carry the structure of the process.
 
 If it's not clear whether a shape is a diagram or a box, keep it as it is and flag it for a person to decide.
+
+**Highlight boxes on photos.** When the old deck draws a box on a photo to point something out, such as a person or a line of text on a wall, keep it: a Magenta outline, 1.5 pt, no fill, with 8 pt rounded corners. Keep the same boxes the old deck had; don't add new ones.
 
 ## Title area
 
@@ -151,6 +162,7 @@ Otherwise, leave it out.
 - Proxima Nova Bold, 28 pt, Black (#1B1212).
 - Without an eyebrow, the title moves up into the eyebrow's place (see the table above).
 - Sentence case, no full stop.
+- Words, not symbols: "Your team at WITHIN", not "Your team @ WITHIN". The same goes for +, / and arrows standing in for words. & is fine. When restyling, don't change a title yourself: suggest the new wording in the plan.
 - One line on standard slides. In the title-plus-picture layout it can wrap onto up to four lines in columns 1–4.
 
 **Confidential label (optional, covers only):** "Confidential" in the eyebrow position, top left: Proxima Nova Bold 12 pt. White on dark photos and Magenta, Black on light photos. Use it when the deck contains pricing or client information.
@@ -174,6 +186,8 @@ The footer sits in the strip below 376 pt. It has two parts, both in Gelasio Reg
 - 6 pt, Dark grey, right-aligned to the 690 pt margin, on the same line as the copyright.
 
 Nothing else goes in the footer: no logo, client name or date.
+
+**Restyling:** delete the old deck's footer and copy the template's copyright line and page number in their place. Don't restyle the old ones, because they keep their old size and position.
 
 ## Text on slides
 
@@ -207,7 +221,11 @@ Proxima Nova Bold is used for headings and labels. Gelasio is used for everythin
 
 **Never go below 8 pt** for anything except the footer.
 
+**Too much text for 10 pt:** if a slide's text would only fit at 8 pt and it isn't reference detail, split it across two slides rather than set it small. When restyling, suggest the split in the plan and wait for a yes.
+
 **Emphasis:** set key terms in Gelasio Bold, in the same colour as the text around them. Bold a few words per paragraph at most, never whole sentences. Don't use Magenta or italics for emphasis in body text; italics are for quotes. See [typography.md → Rules](../01-foundations/typography.md#rules).
+
+**Restyling: keep the old deck's emphasis.** Words the old deck picked out, in bold, colour, underline or a highlight, keep their emphasis as Gelasio Bold. Losing it changes what the slide says.
 
 ### Decks in German
 
@@ -285,7 +303,7 @@ Typical uses:
 
 If more than about a fifth of the text on a slide is Magenta, it has stopped highlighting anything.
 
-**Bullets:** use Magenta bullets when nothing else on the slide is Magenta. If the slide already uses Magenta (names, numbers, key labels), use Black bullets so the accent isn't diluted.
+**Bullets:** use Magenta bullets when nothing else on the slide is Magenta. If the slide already uses Magenta (names, numbers, headings, key labels), use Black bullets so the accent isn't diluted. One focal point per slide: Magenta headings and Magenta bullets together is two.
 
 **Every content slide has a Magenta accent.** Template slides have one built in. On any other slide, and especially text-heavy ones, choose one kind of element from this list, the first that fits, and make it Magenta:
 
@@ -315,8 +333,9 @@ The logo goes on the **cover and the closing slide only**. Content slides don't 
 - **Size:** 1.97 × 0.95 cm (about 56 × 27 pt). This is also the **minimum size**. Never use the logo smaller than this.
 - **Clear space:** leave at least the height of the logo (0.95 cm) empty on every side. The copyright line below it is the one exception.
 - **Version:**
-  - **White** on photos and on Magenta.
-  - **Full colour** on light photos and Off white.
+  - **White** on photos and on Magenta. This includes cover photos.
+  - **Full colour** on Off white, and on a photo only where it's very light behind the logo.
+  - Check the logo can be read against the part of the photo it sits on. If it gets lost, switch it to White.
 - Never stretch the logo or add a drop shadow, outline or other effect.
 
 ## Images on slides
@@ -390,13 +409,13 @@ The brush stroke is WITHIN's signature graphic. Use it where it does a job, neve
 
 **There are four uses.** They're described with the Magenta stroke. On the Off white stroke, swap the White text and logos for the colours under "On the stroke" below.
 
-1. **Cover title band.** Runs off the left edge and ends the same distance past the content as the space above and below it (see Framing), around the vertical middle of the slide. A short title gives a short band. Everything on it starts on the 30 pt margin, in White:
+1. **Cover title band.** Runs off the left edge and ends the same distance past the content as the space above and below it (see Framing), around the vertical middle of the slide. A short title gives a short band. Size the band to the text: only as tall as the text plus the framing space, with the text centred top to bottom in the paint. Make the title's text box as wide as the band allows, so the title wraps onto as few lines as it can. The band shouldn't cover the photo's subject; if it would, shorten the text (subtitle and date only, other lines go) or use a shorter stroke. Everything on it starts on the 30 pt margin, in White:
    - title in Proxima Nova Bold: 60 pt, on one or two lines; drop to 44 pt only when a longer title, such as a client and project name, won't fit on two lines at 60 pt
    - optional subtitle in Proxima Nova Bold 18 pt
    - optional date in Gelasio Regular 9 pt, written in full, for example "10th November 2026"
 2. **Behind a client logo** on case study slides. Sized to fill one third, top on the content line (about 104 pt), with the logo in White.
 3. **Behind a logo wall.** Two strokes turned to run vertically, overlapping so that they read as one large stroke, filling the right half of the slide (from about 330 pt to the 690 pt margin), with two columns of White logos centred on them. Let them end at different lengths so the bottom edge stays ragged. They bleed off the top or the bottom, not both. Keep the last logo at least 24 pt from the end of the paint; stretch the stroke or use fewer logos if it doesn't fit.
-4. **Corner label** on a cover. A short stroke, condensed to fit the label with even space around it, set diagonally across the top-right corner so that no corner of the stroke pokes back into the slide, carrying a one- or two-word status such as "Adapted scope". Text in Proxima Nova Bold 12 pt, White, capitals, following the angle of the stroke.
+4. **Corner label** on a cover. A short stroke, condensed to fit the label with even space around it, set diagonally across the top-right corner so that no corner of the stroke pokes back into the slide, carrying a one- or two-word status such as "Adapted scope". Text in Proxima Nova Bold 12 pt, White, capitals, following the angle of the stroke. When restyling, a status label on the old cover (such as "Updated document" in a corner) becomes this corner label, copied from the template's cover.
 
 **On the stroke:** Proxima Nova Bold text and logos only, plus the cover date. No body text, no italics.
 
@@ -425,7 +444,8 @@ There are two chart patterns: the **week-by-week plan** and the **roadmap (Gantt
 - **Week label:** Proxima Nova Bold 12 pt, Black, at the top of each column.
 - **Progress arrow:** dashed Magenta, under the week labels, one arrow per stage.
 - **Stage:** number in Proxima Nova Bold 18 pt Magenta, name underneath in Proxima Nova Bold 8 pt Black.
-- **Icon card:** a White card 47 pt tall holding one line icon. Use icons where you can; a photo can stand in for the key event, such as the workshop day. A stage that runs over two weeks gets one card across both columns.
+- **Icon card:** a White card 47 pt tall holding one line icon. Use icons where you can; a photo can stand in for the key event, such as the workshop day. The photo fills the whole card, cropped to the card's shape with its 8 pt corners; never a circle or a small photo inside the card. A stage that runs over two weeks gets one card across both columns.
+- **Choosing icons:** each icon shows what happens in its stage (a conversation for interviews, a screen or document for a platform), not a general idea such as a rocket or a gear. If no Lucide icon fits, ask. Every icon on the slide has the same 1.5 stroke; don't keep an icon from the old deck next to Lucide ones.
 - **Icons:** take them from [Lucide](https://lucide.dev), the same set as the WITHIN website, so slides and web share one icon style. On lucide.dev, set the colour to Black (#1B1212) and the stroke width to 1.5, then download a PNG at 2× size or larger. Google Slides can't import SVG files. For anything other than Slides, use the ready-styled SVGs in [assets/icons/lucide/](../assets/icons/lucide/). Don't mix in icons from other sets.
 - **Description:** Gelasio 8 pt, Black, below the card.
 
@@ -436,6 +456,15 @@ There are two chart patterns: the **week-by-week plan** and the **roadmap (Gantt
 - **Rows** are about 21.6 pt tall, one item per row, in date order.
 - **Legend** along the bottom, ending at the 376 pt line and starting where the time columns start: Gelasio 8 pt Dark grey, with a small swatch of each mark. Include every mark used on the chart.
 - **Caveat line** (optional), such as "Indicative · to agree together in co-design": bottom-left, in the same style as the legend.
+
+### Tables
+
+For a grid of text, such as a list of numbered parts with descriptions, or stages with "What?" and "Why?" rows.
+
+- **Lines between rows only,** Mid grey, 0.5 pt, running the full width of the table. No column lines and no outer frame: the columns are held by the grid and the gutters.
+- **Space around lines:** at least 9 pt between a line and the text above and below it. Text never touches a line.
+- **No fills:** no grey or coloured header column, and no White cells. The table sits on the Off white background.
+- **Row labels and column headings** in Proxima Nova Bold, the rest in Gelasio, at the body size the amount of text allows (see [Text on slides](#text-on-slides)). Numbers in the first column can be the slide's Magenta accent.
 
 ## Dividers
 
@@ -453,7 +482,9 @@ A quick check before a deck goes out. Most of these repeat rules above.
 
 - Any font or weight other than **Proxima Nova Bold** and **Gelasio Regular / Italic / Bold**. Gelasio Bold is for emphasis only. No Extrabold, Semibold or Light.
 - Magenta or italics to emphasise words in body text. Use Gelasio Bold instead (see [Text on slides](#text-on-slides)). Italics are only for quotes.
-- Text smaller than 8 pt, other than the footer.
+- Text smaller than 8 pt, other than the footer. Long text set at 8 pt to make it fit: split the slide instead.
+- Symbols in place of words in titles, such as @ or +.
+- Losing the emphasis the old deck had on key words when restyling.
 - US spelling. Use UK English throughout ("behaviours", "organisation", "programme"). The exceptions are a client's own words, such as a quote or a phrase they coined, which keep their spelling. German decks follow [Decks in German](#decks-in-german).
 - Mixing du and Sie, or English and German, in one deck.
 - Squeezing line spacing to fit more in. Change the layout or cut words instead.
@@ -464,6 +495,7 @@ A quick check before a deck goes out. Most of these repeat rules above.
 - Any grey for text other than Dark grey.
 - Magenta as decoration, or on more than about a fifth of the text.
 - Content slides with no Magenta accent at all (see [Magenta accent](#magenta-accent)).
+- Two kinds of Magenta on one slide, such as Magenta headings with Magenta bullets.
 - Yellow anywhere except as a diagram fill with Black text on it.
 
 **Images and graphics**
@@ -472,7 +504,10 @@ A quick check before a deck goes out. Most of these repeat rules above.
 - Stretching or squashing photos or the logo. A brush stroke may be stretched only to frame its content (see [Brush stroke](#brush-stroke)).
 - Shadows, borders or effects on photos, text or logos.
 - Ovals, circles or square-cornered boxes holding text. Use cards (see [Shapes](#shapes)).
-- Cards with large or uneven corners. Every card's corners are about 8 pt (see [Cards and drop shadows](#cards-and-drop-shadows)).
+- Cards with large or uneven corners, or White boxes with square corners. Every card's corners are about 8 pt (see [Cards and drop shadows](#cards-and-drop-shadows)).
+- Logos or badges with a White background sitting straight on Off white or a photo. Put them in a card.
+- Column lines, outer frames or filled cells in tables (see [Tables](#tables)).
+- A cover brush stroke that hides most of the photo.
 - The logo on content slides, or smaller than 1.97 × 0.95 cm.
 - The brush stroke bleeding off more than one edge (except the corner label).
 
@@ -481,4 +516,6 @@ A quick check before a deck goes out. Most of these repeat rules above.
 - Content outside the 30 pt margins or below 376 pt. Full-bleed photos and the brush stroke are the exceptions.
 - Text that sits in from the margin because of text box padding (see [Lining up text](#lining-up-text)).
 - Titles that change position or size from slide to slide.
+- A bigger gap between the title and the content than the template has. Content starts at about 100 pt.
+- The same layout on three or more slides in a row.
 - Leftover objects sitting off the edge of the canvas.

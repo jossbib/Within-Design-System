@@ -140,25 +140,31 @@ It's a copy, so edit it directly. Use the slides template as your reference for 
 First, read every slide in my deck and look at each one as an image. Then reply with a plan, slide by slide:
 - the closest slide type in slide-types.md and its template slide number, or "no match"
 - what you'll change, in a few words
+- anything to suggest, for me to say yes or no to:
+  - slides to split: any slide whose text would only fit below 10 pt, or that puts a quote and case study images together
+  - titles with symbols in place of words, such as @, with the wording you'd use instead
+  - a short title with an awkward gap under it: framing words that could move into an eyebrow or intro line
+  - three or more slides in a row with the same layout, and which one you'd set another way (for example, a list as cards)
 Then wait for me to say go ahead.
 
 When I say go, work through each slide in this order:
-1. Text: only Proxima Nova Bold and Gelasio, at the sizes and colours in layout-rules.md. Put the eyebrow and title in the title area positions, the same on every slide, and never make a title smaller to fit.
-2. Colour: Off white backgrounds; White only for cards. Give every content slide a Magenta accent, using the table in layout-rules.md (Magenta accent), including text-heavy slides near the end of the deck.
-3. Shapes: replace shapes using the table in layout-rules.md (Shapes). Ovals and other boxes holding text become cards; decoration goes. Keep and restyle diagrams, and flag any shape you're not sure about. Card corners must be about 8 pt: where possible, copy an existing card with the right corners and change only its width. If you can't set the corners, list every card you made or resized so I can fix them.
+1. Text: only Proxima Nova Bold and Gelasio, at the sizes and colours in layout-rules.md. Put the eyebrow and title in the title area positions, the same on every slide, and never make a title smaller to fit. Main content starts at about 100 pt, as on the template. Keep the old deck's emphasis: words in bold, colour or a highlight become Gelasio Bold. Keep the wording exactly; don't trim or rewrite it.
+2. Colour: set every slide's background to Off white, including slides with no template match and slides you add; White only for cards. Give every content slide a Magenta accent, using the table in layout-rules.md (Magenta accent), including text-heavy slides near the end of the deck. Only one kind of Magenta per slide: if headings or names are Magenta, bullets are Black.
+3. Shapes: replace shapes using the table in layout-rules.md (Shapes). Ovals and other boxes holding text become cards; decoration goes. Every White box is a card with 8 pt corners. Quotes go in a card. Logos, badges and icons saved on a White background go in a card. Keep highlight boxes on photos (Magenta outline, 1.5 pt, 8 pt corners) and process shapes behind steps (White on Off white). Tables get lines between rows only, as in layout-rules.md (Tables). Keep and restyle diagrams, and flag any shape you're not sure about. Card corners must be about 8 pt: where possible, copy an existing card with the right corners and change only its width. If you can't set the corners, list every card you made or resized so I can fix them.
 4. Layout: keep everything inside the 30 pt margins and above 376 pt. Line up text, cards and photos to the column grid, using the spacing steps. Line text up by its visible edge, as in layout-rules.md (Lining up text): new text boxes come with padding, so copy an existing text box instead, or move the box to make up for it.
-5. Images: move each photo into one of the layouts in layout-rules.md (Fitting photos into a restyled deck), filling its frame without stretching. On the cover, use the closest cover slide type.
+5. Images: move each photo into one of the layouts in layout-rules.md (Fitting photos into a restyled deck), filling its frame without stretching. No borders on photos. On the cover, use the closest cover slide type: the brush stroke only as tall as the text plus its framing space, with the text centred in it and the photo's subject left visible; the White logo on a photo; and any status label from the old cover (such as "Updated document") as the template's corner label. In a week-by-week plan, choose Lucide icons that show what happens in each stage, and fill any photo card edge to edge.
    - To crop, try this: put a rectangle at the exact size and position of the frame with a unique label in it, replace it with the photo using centre crop (replaceAllShapesWithImage with CENTER_CROP and the photo's contentUrl), then delete the old photo.
    - If that doesn't work, scale the photo without stretching so it fits the frame's width, line it up with the frame's top and left edges, and list it for me to crop.
    - You can't recolour photos. List any that need to be black and white or Magenta duotone, such as the cover.
    - If a photo needs adding or replacing and you can't do it, leave a Mid grey rectangle the size of the frame, labelled with the photo needed (for example "Photo: workshop, full colour"), and list it.
-6. Footer: the copyright line on every slide, and the page number on every slide except the cover and closing slide. Remove any other footer.
+6. Footer: delete the old deck's footer and copy the template's copyright line and page number in its place, at the template's size. The copyright line goes on every slide, and the page number on every slide except the cover and closing slide.
 
 While you work:
-- Where a slide matches a template slide type, copy that template slide's positions and sizes.
+- Where a slide matches a template slide type, copy that template slide's positions, sizes and gaps.
+- Where cards hold only a few words, make them bigger to fill the space and the text bigger (up to 14 pt).
 - Don't change the wording, facts, figures or slide order, and don't add or delete slides without asking.
 - If text doesn't fit, tell me. Never shrink text or spacing to make it fit.
-- After each slide, look at it as an image again. Fix anything that overflows or overlaps, then look again.
+- After each slide, look at it as an image again and check: Off white background; no White box with square corners; one kind of Magenta; emphasis kept from the old deck; title and content in the template's positions; nothing overflows or overlaps. Fix anything wrong, then look again.
 
 When you've finished, give me:
 - what you changed, one line per slide
@@ -321,8 +327,13 @@ List every problem you find, slide by slide, with the rule it breaks. Look espec
 - titles that aren't sentence case or end with a full stop
 - Magenta or italics used to emphasise body text
 - Magenta used on more than about a fifth of the text on a slide
-- content slides with no Magenta accent at all
-- ovals, circles or square-cornered boxes holding text, which should be cards
+- content slides with no Magenta accent at all, or two kinds of Magenta on one slide (such as Magenta headings and Magenta bullets)
+- slides with a White background instead of Off white
+- ovals, circles or square-cornered boxes holding text, which should be cards, and White boxes with square corners
+- logos or badges with a White background not sat in a card
+- tables with column lines, frames or filled cells
+- the same layout on three or more slides in a row
+- titles with symbols in place of words, such as @
 - cards whose corners look larger than others in the deck
 - photos that don't fill their space, have a border, or are in colour where they should be black and white
 - more than one divider or brush stroke on a slide
@@ -367,3 +378,12 @@ A running list of fixes, added whenever an AI tool gets something wrong. When a 
 | Dec 2026, round 1 | Claude with Google Slides | Photos stayed where the old deck had them, not filling their space, some with White borders | Fit each photo into a template layout and fill the frame: [Fitting photos into a restyled deck](layout-rules.md#fitting-photos-into-a-restyled-deck) |
 | Dec 2026, round 1 | Claude with Google Slides | Couldn't upload images, recolour the cover to black and white, or (probably) crop | Claude leaves labelled grey boxes and a to-do list; a person recolours and crops ([Restyling a deck](#restyling-a-deck)) |
 | Dec 2026, round 1 | Claude | No rules for German decks | [Decks in German](layout-rules.md#decks-in-german) in layout-rules.md |
+| Dec 2026, round 2 | Claude with Google Slides | Slides with no template match, and quote slides, were left with White backgrounds | The prompt sets Off white on every slide and checks it after each one |
+| Dec 2026, round 2 | Claude with Google Slides | Bold and highlighted words from the old deck lost their emphasis; one bio was trimmed | Keep the old deck's emphasis as Gelasio Bold, and the wording exactly: [Text on slides](layout-rules.md#text-on-slides) |
+| Dec 2026, round 2 | Claude with Google Slides | Magenta headings with Magenta bullets on the same slide | One kind of Magenta per slide: [Magenta accent](layout-rules.md#magenta-accent) |
+| Dec 2026, round 2 | Claude with Google Slides | The old footer was restyled and kept its larger size | Delete the old footer and copy the template's: [Footer](layout-rules.md#footer) |
+| Dec 2026, round 2 | Claude with Google Slides | Tables got column lines and frames; one lost its gap between text and line | Lines between rows only: [Tables](layout-rules.md#tables) |
+| Dec 2026, round 2 | Claude with Google Slides | Process shapes and highlight boxes on photos from the old deck were dropped | Keep them, restyled: [Shapes](layout-rules.md#shapes) |
+| Dec 2026, round 2 | Claude with Google Slides | Cover brush stroke covered most of the photo; Black logo lost on a dark photo; "Updated document" label dropped | [Brush stroke](layout-rules.md#brush-stroke) use 1 and 4, and [Logo placement](layout-rules.md#logo-placement) |
+| Dec 2026, round 2 | Claude with Google Slides | Very small text on dense quote slides, and quotes mixed with case study images | The plan suggests splits for a yes or no: [Restyle a deck](#restyle-a-deck) |
+| Dec 2026, round 2 | Claude with Google Slides | Roadmap icons didn't match their stage, one icon had a heavier stroke, and a photo was circle-cropped | [Week-by-week plan](layout-rules.md#week-by-week-plan) |
