@@ -20,7 +20,7 @@ The brand owner does this once. After that, nobody needs to find, download or at
 3. In the project's instructions, paste the [WITHIN context brief](#within-context-brief), then the [starter prompt](#starter-prompt) underneath it, without the starter prompt's last line ("Reply Ready...").
 4. Share the project with the team.
 
-**When the rules change on GitHub,** open the project and sync its GitHub files so Claude has the latest version.
+**When the rules change on GitHub,** the project picks up the new version by itself, so there's nothing to sync or upload. To check, start a chat in the project and ask Claude to quote a section that has just changed. The prompts on this page aren't in the project's files: copy them from here each time, so you always paste the latest version.
 
 **To restyle decks,** each person also connects Google Drive to their own Claude account once, in Claude's settings under Connectors. Without it, Claude can't open or edit a deck.
 
