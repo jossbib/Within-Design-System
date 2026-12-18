@@ -152,12 +152,12 @@ First, read every slide in my deck (slides 1 to [X − 1]) and look at each one 
 - anything to suggest, for me to say yes or no to:
   - slides to split: any slide whose text would only fit below 10 pt, or that puts a quote and case study images together. For each split, say how you'd share the content so neither slide is left with a large empty area
   - titles with symbols in place of words, such as @, with the wording you'd use instead
-  - the eyebrow for each content slide that doesn't have one (every content slide needs one; see Title area in layout-rules.md), such as framing words from the title or the section name
+  - a short title with an awkward gap under it: framing words that could move into an eyebrow or intro line
   - three or more slides in a row with the same layout, and which one you'd set another way (for example, a list as cards)
 Then wait for me to say go ahead.
 
 When I say go, work through each slide in this order:
-1. Text: only Proxima Nova Bold and Gelasio, at the sizes and colours in layout-rules.md. Give every content slide an eyebrow, and put the eyebrow and title in the title area positions, the same on every slide; never make a title smaller to fit. Bullet lists sit inside the margin: bullet 14 pt in and text 25 pt in from a text box on the margin, as on template slide 17 (layout-rules.md, Lining up text). No bullet hangs into the margin. Main content starts at about 100 pt, as on the template. Keep the old deck's emphasis: words in bold, colour or a highlight become Gelasio Bold. Keep the wording exactly; don't trim or rewrite it.
+1. Text: only Proxima Nova Bold and Gelasio, at the sizes and colours in layout-rules.md. Place the title by the content, as in layout-rules.md (Title area): copy the gap between the title and the content from the matching template slide (about 60 pt from the top of the title's box to the top of the content). If the content starts lower, the title moves down with it; if there's an eyebrow, it sits above the title and the title moves down to make room. Never make a title smaller to fit. Bullet lists sit inside the margin, with the indent copied from the matching template slide (slide 17's where none matches). No bullet hangs into the margin. Main content starts where it does on the matching template slide, at about 100–111 pt. Keep the old deck's emphasis: words in bold, colour or a highlight become Gelasio Bold. Keep the wording exactly; don't trim or rewrite it.
 2. Colour: set every slide's background to Off white, including slides with no template match and slides you add; White only for cards. Give every content slide a Magenta accent, using the table in layout-rules.md (Magenta accent), including text-heavy slides near the end of the deck. Only one kind of Magenta per slide: if headings or names are Magenta, bullets are Black.
 3. Shapes: replace shapes using the table in layout-rules.md (Shapes). Ovals and other boxes holding text become cards; decoration goes. Every White box is a card with 8 pt corners. Quotes go in a card. Logos, badges and icons saved on a White background go in a card. Keep highlight boxes on photos (Magenta outline, 1.5 pt, 8 pt corners) and process shapes behind steps (White on Off white). Tables get a line along the top and lines between rows, nothing else, as in layout-rules.md (Tables). Keep and restyle diagrams, and flag any shape you're not sure about. Card corners must be about 8 pt: where possible, copy an existing card with the right corners and change only its width. If you can't set the corners, list every card you made or resized so I can fix them.
 4. Layout: keep everything inside the 30 pt margins and above 376 pt. Line up text, cards and photos to the column grid, using the spacing steps. Line text up by its visible edge, as in layout-rules.md (Lining up text): new text boxes come with padding, so copy an existing text box instead, or move the box to make up for it.
@@ -173,7 +173,7 @@ While you work:
 - Where cards hold only a few words, make them bigger to fill the space and the text bigger (up to 14 pt).
 - Don't change the wording, facts, figures or slide order, and don't add or delete slides without asking.
 - If text doesn't fit, tell me. Never shrink text or spacing to make it fit.
-- After each slide, look at it as an image again and check: Off white background; no White box with square corners; one kind of Magenta; emphasis kept from the old deck; eyebrow, title and content in the template's positions; bullets inside the margin; no large empty area; nothing overflows or overlaps. Fix anything wrong, then look again.
+- After each slide, look at it as an image again and check: Off white background; no White box with square corners; one kind of Magenta; emphasis kept from the old deck; the same gap between the title and the content as the template; bullets inside the margin; no large empty area; nothing overflows or overlaps. Fix anything wrong, then look again.
 
 When you've finished, give me:
 - what you changed, one line per slide
@@ -343,7 +343,7 @@ List every problem you find, slide by slide, with the rule it breaks. Look espec
 - logos or badges with a White background not sat in a card
 - tables with column lines, frames or filled cells, or no line along the top
 - bullets that hang into the margin
-- content slides with no eyebrow
+- titles left at the top with a large gap above the content, or eyebrows squeezed in above a title that hasn't moved down
 - large empty areas, such as two team cards with nothing beside them
 - the same layout on three or more slides in a row
 - titles with symbols in place of words, such as @
@@ -351,7 +351,7 @@ List every problem you find, slide by slide, with the rule it breaks. Look espec
 - photos that don't fill their space, have a border, or are in colour where they should be black and white
 - more than one divider or brush stroke on a slide
 - the logo on content slides
-- text that sits in from the left margin, or eyebrows and titles that move from slide to slide
+- text that sits in from the left margin, or titles that change size or left edge from slide to slide
 - placeholder text left in from the template, or [TO CONFIRM] notes still in place
 - facts or figures that differ between slides, such as prices, dates or names
 
@@ -401,7 +401,7 @@ A running list of fixes, added whenever an AI tool gets something wrong. When a 
 | Dec 2026, round 2 | Claude with Google Slides | Very small text on dense quote slides, and quotes mixed with case study images | The plan suggests splits for a yes or no: [Restyle a deck](#restyle-a-deck) |
 | Dec 2026, round 2 | Claude with Google Slides | Roadmap icons didn't match their stage, one icon had a heavier stroke, and a photo was circle-cropped | [Week-by-week plan](layout-rules.md#week-by-week-plan) |
 | Dec 2026, round 2 | Claude with Google Slides | Titles and eyebrows came out closer to the template when the template slides were pasted into the deck as a parts kit | Pasting in the template slides is now a step in [Restyling a deck](#restyling-a-deck), and part of the prompt |
-| Dec 2026, round 3 | Claude with Google Slides | Bullets hung out into the margin. The template itself set them two different ways | One bullet indent, from template slide 17: [Lining up text](layout-rules.md#lining-up-text) |
-| Dec 2026, round 3 | Claude with Google Slides | Slides with no eyebrow had a large gap between the title and the content | Every content slide has an eyebrow: [Title area](layout-rules.md#title-area) |
+| Dec 2026, round 3 | Claude with Google Slides | Bullets hung out into the margin | Copy the indent from the matching template slide: [Lining up text](layout-rules.md#lining-up-text) |
+| Dec 2026, round 3 | Claude with Google Slides | Titles stayed at the top while the content started lower, leaving a large gap; the old rule fixed the title's position | The title follows the content, at the template's gap: [Title area](layout-rules.md#title-area) |
 | Dec 2026, round 3 | Claude with Google Slides | Tables had no clear top edge | A line along the top of every table: [Tables](layout-rules.md#tables) |
 | Dec 2026, round 3 | Claude with Google Slides | A split left two team cards with half the slide empty; an outputs slide set the logo alone above the images | Share content across splits; two team cards get text beside them; outputs lead with the images: [slide-types.md](slide-types.md) |

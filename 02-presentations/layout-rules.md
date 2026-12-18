@@ -51,7 +51,7 @@ Use four steps of spacing. **The more closely two things are related, the smalle
 
 **Fixed spacing set elsewhere:**
 
-- Main content starts at about 100 pt and stops at 376 pt (see [Title area](#title-area) and [Slide size and margins](#slide-size-and-margins)).
+- Main content starts at about 100–111 pt, as on the matching template slide, and stops at 376 pt. The title follows the content (see [Title area](#title-area) and [Slide size and margins](#slide-size-and-margins)).
 - **Between cards:** 12 pt, always, so each card's shadow stays clear of the next.
 - **Inside cards:** about 9 pt padding.
 - **After each paragraph:** 8 pt (see [Line spacing](#line-spacing)).
@@ -74,13 +74,10 @@ When you add a text box, do one of these:
 
 **Restyling an old deck:** old text boxes often have the default padding, or centred text. Check every text box against the margin, not only new ones.
 
-**Bullet lists sit inside the margin.** The text box stays on the margin, and the list is indented within it:
+**Bullet lists sit inside the margin.** The text box stays on the margin, and the list is indented within it, so the bullet is inside the margin and lines that wrap line up under the text, not under the bullet. A bullet never hangs out into the margin, even when that would line the text up with the title.
 
-- The bullet 14 pt in from the edge of the text box: 44 pt on a box at the 30 pt margin.
-- The text 25 pt in: 55 pt on a box at the 30 pt margin. Lines that wrap line up under the text, not under the bullet.
-- In Google Slides (Format → Align & indent → Indentation options): left indent 0.875 cm, with a hanging first line of 0.375 cm. Through the Slides API: indentStart 24.8 pt, indentFirstLine 14.2 pt.
-
-A bullet never hangs out into the margin, even when that would line the text up with the title. Copy a bulleted text box from the template (slide 17) to get this right.
+- **Copy the indent from the matching template slide,** or copy its bulleted text box. For example, slide 6 puts the bullet 18 pt in and the text 36 pt in; slide 17 puts the bullet 14 pt in and the text 25 pt in.
+- **Where no template slide matches,** use slide 17's: in Google Slides (Format → Align & indent → Indentation options), left indent 0.875 cm with a hanging first line of 0.375 cm; through the Slides API, indentStart 24.8 pt and indentFirstLine 14.2 pt.
 
 ## Cards and drop shadows
 
@@ -141,27 +138,36 @@ If it's not clear whether a shape is a diagram or a box, keep it as it is and fl
 
 ## Title area
 
-Every content slide has the same title area in the top-left corner, starting at the 30 pt margin.
+Every content slide has its title area in the top-left corner, starting at the 30 pt margin. The title is never centred or set smaller to fit. If a title is too long, shorten it or move the framing words into an eyebrow.
 
-**Same place on every slide.** The eyebrow and title never move down or get centred to fill a quiet slide, and the title is never set smaller to fit. If a title is too long, shorten it or move the framing words into an eyebrow.
+**The title follows the content.** The gap between the title and the content stays the same on every slide, so where the content starts decides where the title goes:
+
+- **Content placed lower means the title drops down to follow it.** Never leave the title at the top with a large gap under it.
+- **An eyebrow means the title drops down too.** The eyebrow sits above the title, and the title moves down to make room for it. The eyebrow doesn't squeeze in above a title that has stayed at the top.
+- **Copy the gap from the matching template slide.** Measured from the top of the title's text box to the top of the content, it's about 60 pt on most template slides (58–64 pt on slides 6, 9, 14, 15 and 16). Where no template slide matches, use 60 pt.
+- **The highest the title area goes:** the top of the eyebrow's text box (or the title's, with no eyebrow) at about 18–26 pt. If the content starts so high that the title would go above that, move the content down instead.
 
 **Positions** are for text boxes with 0 padding (see [Lining up text](#lining-up-text)):
 
-| | Top of the text box | Top of the capitals |
-|---|---|---|
-| Eyebrow | 26 pt | about 29 pt |
-| Title | about 52 pt | about 55 pt |
-| Title beside a full-height photo or logo wall (no eyebrow) | 26 pt | about 29 pt |
+| | Top of the text box |
+|---|---|
+| Title | about 60 pt above the top of the content, as on the matching template slide |
+| Eyebrow | about 27 pt above the top of the title's text box |
+| Title beside a full-height photo or logo wall (Workshop photos, Logo wall) | 26 pt, level with the top of the picture |
 
-**Eyebrow:** a short label above the title, such as "Case study", "The roadmap" or "Top-line estimates". **Every content slide has one,** so the title is always in the same place and the gap between the title and the content is always the same. Without an eyebrow, the title would sit higher and leave a large gap above content starting at 100 pt. The exceptions are covers, the closing slide, and slides whose title sits beside a full-height photo or logo wall (Workshop photos and Logo wall in [slide-types.md](slide-types.md)): there the title starts in the eyebrow's place, level with the top of the picture.
+On a typical slide with content starting at about 111 pt, that puts the title's text box at about 50 pt, and an eyebrow at about 23 pt. Without an eyebrow, the title stays at about 50 pt: it doesn't move up into the eyebrow's place.
+
+**Eyebrow (optional):** a short label above the title, such as "Case study", "The roadmap" or "Top-line estimates".
 
 - Proxima Nova Bold, 12 pt, Dark grey (#2D2D2C).
 
-What to put in it:
+Use an eyebrow when:
 
-- **Framing words from a wordy title.** Move them into the eyebrow so the title stays short.
-- **The section, when content continues across slides.** Repeat the same eyebrow on each slide in the run, so they read as one section (for example, two slides of "Founders & Managing Partners").
-- **Otherwise, what kind of slide it is or which part of the proposal it belongs to,** such as "Your brief", "Approach", "Testimonials" or "Investment". Keep it to one to three words, and don't repeat the title.
+- **the title is getting too wordy.** Move the framing words into the eyebrow so the title stays short.
+- **content continues across slides.** Repeat the same eyebrow on each slide in the run, so they read as one section (for example, two slides of "Founders & Managing Partners").
+- **the matching template slide has one.**
+
+Otherwise, leave it out.
 
 **Title:**
 
@@ -170,11 +176,11 @@ What to put in it:
 - Words, not symbols: "Your team at WITHIN", not "Your team @ WITHIN". The same goes for +, / and arrows standing in for words. & is fine. When restyling, don't change a title yourself: suggest the new wording in the plan.
 - One line on standard slides. In the title-plus-picture layout it can wrap onto up to four lines in columns 1–4.
 
-**Confidential label (optional, covers only):** "Confidential" in the eyebrow position, top left: Proxima Nova Bold 12 pt. White on dark photos and Magenta, Black on light photos. Use it when the deck contains pricing or client information.
+**Confidential label (optional, covers only):** "Confidential" top left, with the top of its text box at about 26 pt: Proxima Nova Bold 12 pt. White on dark photos and Magenta, Black on light photos. Use it when the deck contains pricing or client information.
 
 **Intro line (optional):** a sentence or two that frames the slide can sit to the right of the title, starting at column 4 (199 pt). Set it in Gelasio 10 pt, with its first line on the title's baseline.
 
-**Main content starts at about 100 pt** from the top on every slide, whatever is underneath.
+**Main content starts at about 100–111 pt** from the top, as on the matching template slide, whatever is underneath. The title area moves with it (see above).
 
 ## Footer
 
@@ -521,8 +527,8 @@ A quick check before a deck goes out. Most of these repeat rules above.
 
 - Content outside the 30 pt margins or below 376 pt. Full-bleed photos and the brush stroke are the exceptions.
 - Text that sits in from the margin because of text box padding (see [Lining up text](#lining-up-text)).
-- Titles that change position or size from slide to slide.
-- A bigger gap between the title and the content than the template has. Content starts at about 100 pt, and every content slide has an eyebrow (see [Title area](#title-area)).
+- Titles that change size or left edge from slide to slide.
+- A title left at the top with a bigger gap above the content than the template has, or an eyebrow squeezed in above a title that hasn't moved down. The title follows the content (see [Title area](#title-area)).
 - Bullets hanging into the margin (see [Lining up text](#lining-up-text)).
 - A large empty area on one side of a slide, such as two team cards with nothing beside them. Move related text into the space, or use a layout that fills it.
 - The same layout on three or more slides in a row.

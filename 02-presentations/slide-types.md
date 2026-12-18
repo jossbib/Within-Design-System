@@ -87,7 +87,7 @@ Every deck starts with **one** cover. Choose the one that fits the deck.
 **Template slide 6.** Plays back the client's situation in their terms, before any solution.
 
 - **Use for:** the brief, the challenge or what came out of early conversations.
-- **On it:** eyebrow (such as "Your brief"), title and a bullet list.
+- **On it:** title and a bullet list.
 - **Text limits:** up to 5 short points, one line each, at 14 pt. For more points, see the body sizes in [Text on slides](layout-rules.md#text-on-slides).
 - **Tip:** use the client's language where you can. Their words keep their spelling.
 
@@ -198,7 +198,7 @@ Use one or more team slides in a row with the same eyebrow, so they read as one 
 **Template slide 17.** What's included for a single fixed price.
 
 - **Use for:** a short project with one fee.
-- **On it:** eyebrow ("Investment"), title, a bullet list of what's included, a divider, and the fee with its Magenta **Fees** label.
+- **On it:** title, a bullet list of what's included, a divider, and the fee with its Magenta **Fees** label.
 - **Text limits:** up to 8 bullets at 12 pt.
 - **Rules:** [Dividers](layout-rules.md#dividers). Show prices as "£8.5k +VAT".
 
