@@ -51,7 +51,7 @@ Use four steps of spacing. **The more closely two things are related, the smalle
 
 **Fixed spacing set elsewhere:**
 
-- Main content starts at about 100–111 pt, as on the matching template slide, and stops at 376 pt. The title follows the content (see [Title area](#title-area) and [Slide size and margins](#slide-size-and-margins)).
+- Main content starts at about 82–111 pt, as on the matching template slide, and stops at 376 pt. The title follows the content (see [Title area](#title-area) and [Slide size and margins](#slide-size-and-margins)).
 - **Between cards:** 12 pt, always, so each card's shadow stays clear of the next.
 - **Inside cards:** about 9 pt padding.
 - **After each paragraph:** 8 pt (see [Line spacing](#line-spacing)).
@@ -144,7 +144,7 @@ Every content slide has its title area in the top-left corner, starting at the 3
 
 - **Content placed lower means the title drops down to follow it.** Never leave the title at the top with a large gap under it.
 - **An eyebrow means the title drops down too.** The eyebrow sits above the title, and the title moves down to make room for it. The eyebrow doesn't squeeze in above a title that has stayed at the top.
-- **Copy the gap from the matching template slide.** Measured from the top of the title's text box to the top of the content, it's about 60 pt on most template slides (58–64 pt on slides 6, 9, 14, 15 and 16). Where no template slide matches, use 60 pt.
+- **Copy the gap from the matching template slide.** Measured from the top of the title's text box to the top of the content, it's about 55–64 pt on the template slides (55 pt on slide 17; 58–64 pt on slides 6, 9, 14, 15 and 16). Where no template slide matches, use 60 pt.
 - **The highest the title area goes:** the top of the eyebrow's text box (or the title's, with no eyebrow) at about 18–26 pt. If the content starts so high that the title would go above that, move the content down instead.
 
 **Positions** are for text boxes with 0 padding (see [Lining up text](#lining-up-text)):
@@ -180,7 +180,7 @@ Otherwise, leave it out.
 
 **Intro line (optional):** a sentence or two that frames the slide can sit to the right of the title, starting at column 4 (199 pt). Set it in Gelasio 10 pt, with its first line on the title's baseline.
 
-**Main content starts at about 100–111 pt** from the top, as on the matching template slide, whatever is underneath. The title area moves with it (see above).
+**Main content starts at about 82–111 pt** from the top, as on the matching template slide, whatever is underneath. The title area moves with it (see above).
 
 ## Footer
 
