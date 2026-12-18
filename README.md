@@ -2,7 +2,7 @@
 
 WITHIN's design decisions, written down as plain text files that both people and AI tools can read.
 
-> **Status: in progress.** The slide layout rules, slide types, AI prompts, colours, typography, logos, imagery and the asset files are complete (first version). Testing round 1 of the AI prompts is done and its fixes are in (December 2026); round 2 uses real proposal decks. Web and print rules are a later phase.
+> **Status: in progress.** The slide layout rules, slide types, AI prompts, colours, typography, logos, imagery and the asset files are complete (first version). Testing rounds 1 and 2 of the AI prompts are done and their fixes are in (December 2026); round 2 restyled a real proposal deck. Round 3 (Test 5) checks those fixes. Web and print rules are a later phase.
 
 ## What this is
 
