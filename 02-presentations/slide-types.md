@@ -87,7 +87,7 @@ Every deck starts with **one** cover. Choose the one that fits the deck.
 **Template slide 6.** Plays back the client's situation in their terms, before any solution.
 
 - **Use for:** the brief, the challenge or what came out of early conversations.
-- **On it:** title and a bullet list.
+- **On it:** eyebrow (such as "Your brief"), title and a bullet list.
 - **Text limits:** up to 5 short points, one line each, at 14 pt. For more points, see the body sizes in [Text on slides](layout-rules.md#text-on-slides).
 - **Tip:** use the client's language where you can. Their words keep their spelling.
 
@@ -132,6 +132,7 @@ Every deck starts with **one** cover. Choose the one that fits the deck.
 - **Text limits:** about 50 words for the challenge; up to 3 bullets per other column at 10 pt.
 - **Rules:** [Images on slides → Case study images](layout-rules.md#case-study-images) and use 2 in [Brush stroke](layout-rules.md#brush-stroke).
 - **Pair it with** the case study impact slide.
+- **Outputs only:** when a case study is split and one slide holds only example outputs, lead with the images in a row and put the logo below them (see [Case study images](layout-rules.md#case-study-images)).
 
 ### Case study impact (quote)
 
@@ -171,6 +172,7 @@ Use one or more team slides in a row with the same eyebrow, so they read as one 
 - **Use for:** the lead team, when a name and role are enough.
 - **On it:** eyebrow, title, and three White cards side by side, each with a name (Magenta), job title and square black-and-white headshot.
 - **Text limits:** three people; name and job title one line each.
+- **Two people:** the cards fill only the left half, so don't leave the right half empty. Put text beside them, as on Team beside bios: a short paragraph on how they'll work with the client, or the start of their bios. When restyling a deck whose bios run onto the next slide, move some of that text up into the space.
 - **Rules:** [Cards and drop shadows](layout-rules.md#cards-and-drop-shadows) and [People photos](layout-rules.md#people-photos-headshots).
 
 ### Team beside bios
@@ -196,7 +198,7 @@ Use one or more team slides in a row with the same eyebrow, so they read as one 
 **Template slide 17.** What's included for a single fixed price.
 
 - **Use for:** a short project with one fee.
-- **On it:** title, a bullet list of what's included, a divider, and the fee with its Magenta **Fees** label.
+- **On it:** eyebrow ("Investment"), title, a bullet list of what's included, a divider, and the fee with its Magenta **Fees** label.
 - **Text limits:** up to 8 bullets at 12 pt.
 - **Rules:** [Dividers](layout-rules.md#dividers). Show prices as "£8.5k +VAT".
 

@@ -74,6 +74,14 @@ When you add a text box, do one of these:
 
 **Restyling an old deck:** old text boxes often have the default padding, or centred text. Check every text box against the margin, not only new ones.
 
+**Bullet lists sit inside the margin.** The text box stays on the margin, and the list is indented within it:
+
+- The bullet 14 pt in from the edge of the text box: 44 pt on a box at the 30 pt margin.
+- The text 25 pt in: 55 pt on a box at the 30 pt margin. Lines that wrap line up under the text, not under the bullet.
+- In Google Slides (Format → Align & indent → Indentation options): left indent 0.875 cm, with a hanging first line of 0.375 cm. Through the Slides API: indentStart 24.8 pt, indentFirstLine 14.2 pt.
+
+A bullet never hangs out into the margin, even when that would line the text up with the title. Copy a bulleted text box from the template (slide 17) to get this right.
+
 ## Cards and drop shadows
 
 **Cards** are white (#FFFFFF) rounded rectangles on the Off white background. Use them to hold one self-contained item: a person, a quote or a timeline icon.
@@ -142,25 +150,22 @@ Every content slide has the same title area in the top-left corner, starting at 
 | | Top of the text box | Top of the capitals |
 |---|---|---|
 | Eyebrow | 26 pt | about 29 pt |
-| Title with an eyebrow | about 52 pt | about 55 pt |
-| Title without an eyebrow | 26 pt | about 29 pt |
+| Title | about 52 pt | about 55 pt |
+| Title beside a full-height photo or logo wall (no eyebrow) | 26 pt | about 29 pt |
 
-**Eyebrow (optional):** a short label above the title, such as "Case study", "The roadmap" or "Top-line estimates".
+**Eyebrow:** a short label above the title, such as "Case study", "The roadmap" or "Top-line estimates". **Every content slide has one,** so the title is always in the same place and the gap between the title and the content is always the same. Without an eyebrow, the title would sit higher and leave a large gap above content starting at 100 pt. The exceptions are covers, the closing slide, and slides whose title sits beside a full-height photo or logo wall (Workshop photos and Logo wall in [slide-types.md](slide-types.md)): there the title starts in the eyebrow's place, level with the top of the picture.
 
 - Proxima Nova Bold, 12 pt, Dark grey (#2D2D2C).
 
-Use an eyebrow when:
+What to put in it:
 
-- **the title is getting too wordy.** Move the framing words into the eyebrow so the title stays short.
-- **content continues across slides.** Repeat the same eyebrow on each slide in the run, so they read as one section (for example, two slides of "Founders & Managing Partners").
-- **the content needs more vertical space.** An eyebrow plus a one-line title takes less height than a title that wraps onto two lines.
-
-Otherwise, leave it out.
+- **Framing words from a wordy title.** Move them into the eyebrow so the title stays short.
+- **The section, when content continues across slides.** Repeat the same eyebrow on each slide in the run, so they read as one section (for example, two slides of "Founders & Managing Partners").
+- **Otherwise, what kind of slide it is or which part of the proposal it belongs to,** such as "Your brief", "Approach", "Testimonials" or "Investment". Keep it to one to three words, and don't repeat the title.
 
 **Title:**
 
 - Proxima Nova Bold, 28 pt, Black (#1B1212).
-- Without an eyebrow, the title moves up into the eyebrow's place (see the table above).
 - Sentence case, no full stop.
 - Words, not symbols: "Your team at WITHIN", not "Your team @ WITHIN". The same goes for +, / and arrows standing in for words. & is fine. When restyling, don't change a title yourself: suggest the new wording in the plan.
 - One line on standard slides. In the title-plus-picture layout it can wrap onto up to four lines in columns 1–4.
@@ -396,6 +401,7 @@ Old decks place photos wherever they fit. When restyling, move each photo into o
 - One image per third (columns 1–4, 5–8, 9–12), about 208 pt wide.
 - Tops line up on the main content line (about 104 pt), with a subheading and text underneath. Leave at least the 15 pt gutter between the bottom of an image and its subheading, the same in every third.
 - Use the client's logo in the first third, on the brush stroke and centred within its paint, then visuals from the work, such as screenshots of outputs. Screenshots have 8 pt rounded corners, like cards.
+- **A slide of example outputs with no text** (such as one split off from a case study): lead with the screenshots, in a row across the thirds on the content line, and put the client logo on its brush stroke below them, in the first third. Don't set the logo on its own above the images with empty space beside it.
 
 ## Brush stroke
 
@@ -461,7 +467,7 @@ There are two chart patterns: the **week-by-week plan** and the **roadmap (Gantt
 
 For a grid of text, such as a list of numbered parts with descriptions, or stages with "What?" and "Why?" rows.
 
-- **Lines between rows only,** Mid grey, 0.5 pt, running the full width of the table. No column lines and no outer frame: the columns are held by the grid and the gutters.
+- **A line along the top, and lines between rows,** Mid grey, 0.5 pt, running the full width of the table. The top line sits above the first row, so the table has a clear start under the title. No column lines, no line under the last row and no side lines: the columns are held by the grid and the gutters.
 - **Space around lines:** at least 9 pt between a line and the text above and below it. Text never touches a line.
 - **No fills:** no grey or coloured header column, and no White cells. The table sits on the Off white background.
 - **Row labels and column headings** in Proxima Nova Bold, the rest in Gelasio, at the body size the amount of text allows (see [Text on slides](#text-on-slides)). Numbers in the first column can be the slide's Magenta accent.
@@ -506,7 +512,7 @@ A quick check before a deck goes out. Most of these repeat rules above.
 - Ovals, circles or square-cornered boxes holding text. Use cards (see [Shapes](#shapes)).
 - Cards with large or uneven corners, or White boxes with square corners. Every card's corners are about 8 pt (see [Cards and drop shadows](#cards-and-drop-shadows)).
 - Logos or badges with a White background sitting straight on Off white or a photo. Put them in a card.
-- Column lines, outer frames or filled cells in tables (see [Tables](#tables)).
+- Column lines, outer frames or filled cells in tables, or a table with no line along its top (see [Tables](#tables)).
 - A cover brush stroke that hides most of the photo.
 - The logo on content slides, or smaller than 1.97 × 0.95 cm.
 - The brush stroke bleeding off more than one edge (except the corner label).
@@ -516,6 +522,8 @@ A quick check before a deck goes out. Most of these repeat rules above.
 - Content outside the 30 pt margins or below 376 pt. Full-bleed photos and the brush stroke are the exceptions.
 - Text that sits in from the margin because of text box padding (see [Lining up text](#lining-up-text)).
 - Titles that change position or size from slide to slide.
-- A bigger gap between the title and the content than the template has. Content starts at about 100 pt.
+- A bigger gap between the title and the content than the template has. Content starts at about 100 pt, and every content slide has an eyebrow (see [Title area](#title-area)).
+- Bullets hanging into the margin (see [Lining up text](#lining-up-text)).
+- A large empty area on one side of a slide, such as two team cards with nothing beside them. Move related text into the space, or use a layout that fills it.
 - The same layout on three or more slides in a row.
 - Leftover objects sitting off the edge of the canvas.
